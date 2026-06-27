@@ -17,6 +17,7 @@ interface Props {
   dataByState: Map<string, StateDataPoint>;
   category: DisplayCategory;
   year: number;
+  allYearsMode?: boolean;
   selectedStateAbbr?: string | null;
   onStateClick?: (abbr: string) => void;
 }
@@ -24,7 +25,7 @@ interface Props {
 const WIDTH = 960;
 const HEIGHT = 580;
 
-export default function NationalMap({ topoData, dataByState, category, year, selectedStateAbbr, onStateClick }: Props) {
+export default function NationalMap({ topoData, dataByState, category, year, allYearsMode, selectedStateAbbr, onStateClick }: Props) {
   const [hoveredFips, setHoveredFips] = useState<string | null>(null);
   const [tooltipPos, setTooltipPos] = useState({ x: 0, y: 0 });
 
@@ -136,17 +137,17 @@ export default function NationalMap({ topoData, dataByState, category, year, sel
               {value > 0 ? (
                 <>
                   <text x={tx + 10} y={ty + 36} fill="#d4a96a" fontSize={11}>
-                    {formatKwh(value)}
+                    {formatKwh(value)}{allYearsMode ? " (cumulative)" : ""}
                   </text>
                   {point && (
-                    <text x={tx + 10} y={ty + 52} fill="#8a7050" fontSize={10}>
+                    <text x={tx + 10} y={ty + 52} fill="#b08050" fontSize={10}>
                       Pop. enslaved: {point.population_enslaved.toLocaleString()}
                     </text>
                   )}
                 </>
               ) : (
-                <text x={tx + 10} y={ty + 36} fill="#8a7050" fontSize={11}>
-                  No data for {year}
+                <text x={tx + 10} y={ty + 36} fill="#b08050" fontSize={11}>
+                  No data for {allYearsMode ? "this region" : year}
                 </text>
               )}
             </g>

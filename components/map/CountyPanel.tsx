@@ -9,6 +9,7 @@ interface Props {
   county: CountyDataPoint;
   category: DisplayCategory;
   year: number;
+  allYearsMode?: boolean;
   onClose: () => void;
 }
 
@@ -25,7 +26,7 @@ const CONFIDENCE_COLORS = {
   modeled: "text-orange-400 bg-orange-950/40 border-orange-700/50",
 };
 
-export default function CountyPanel({ county, category, year, onClose }: Props) {
+export default function CountyPanel({ county, category, year, allYearsMode, onClose }: Props) {
   const total = totalEnergy(county.energy_kwh);
 
   return (
@@ -35,7 +36,7 @@ export default function CountyPanel({ county, category, year, onClose }: Props) 
         <div>
           <h2 className="text-xl font-bold text-amber-100 leading-tight">{county.county_name}</h2>
           <p className="text-sm text-amber-400/90 mt-1">
-            {county.state_name} · {year}
+            {county.state_name} · {allYearsMode ? "1615–1865 · All Years" : year}
           </p>
         </div>
         <button

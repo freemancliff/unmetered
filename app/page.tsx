@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo, useEffect } from "react";
-import type { DisplayCategory, StateDataPoint, CountyDataPoint } from "@/data/types";
+import type { DisplayCategory, StateDataPoint, CountyDataPoint, EnergyBreakdown } from "@/data/types";
 import { getCategoryValue, CATEGORY_LABELS } from "@/data/types";
 import NationalMap from "@/components/map/NationalMap";
 import CountyMap from "@/components/map/CountyMap";
@@ -16,6 +16,8 @@ import sampleData from "@/data/sample/states-sample.json";
 
 const ALL_DATA = sampleData as StateDataPoint[];
 const AVAILABLE_YEARS = [...new Set(ALL_DATA.map((d) => d.year))].sort((a, b) => a - b);
+const MIN_YEAR = AVAILABLE_YEARS[0];
+const MAX_YEAR = AVAILABLE_YEARS[AVAILABLE_YEARS.length - 1];
 
 function snapYear(year: number) {
   return AVAILABLE_YEARS.reduce((prev, y) =>
@@ -23,18 +25,35 @@ function snapYear(year: number) {
   );
 }
 
+// Aggregate all years for a state into a single synthetic StateDataPoint
+function aggregateState(rows: StateDataPoint[]): StateDataPoint {
+  const energy: EnergyBreakdown = { productive: 0, resistance: 0, conflict: 0, foreclosed: 0 };
+  let population = 0;
+  for (const r of rows) {
+    energy.productive += r.energy_kwh.productive;
+    energy.resistance += r.energy_kwh.resistance;
+    energy.conflict += r.energy_kwh.conflict;
+    energy.foreclosed += r.energy_kwh.foreclosed;
+    population += r.population_enslaved;
+  }
+  const base = rows[rows.length - 1];
+  return {
+    ...base,
+    energy_kwh: energy,
+    population_enslaved: population,
+    methodology_note: `ALL YEARS (${MIN_YEAR}–${MAX_YEAR}) cumulative total. ` + base.methodology_note,
+  };
+}
+
 export default function HomePage() {
   const [year, setYear] = useState(1850);
+  const [allYearsMode, setAllYearsMode] = useState(false);
   const [category, setCategory] = useState<DisplayCategory>("total");
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [topoData, setTopoData] = useState<any>(null);
 
-  // National view: selected state opens StatePanel (not county drill-down)
   const [selectedStateForPanel, setSelectedStateForPanel] = useState<{ abbr: string; name: string } | null>(null);
-
-  // County view: after clicking "View counties" in StatePanel
   const [selectedState, setSelectedState] = useState<{ abbr: string; name: string } | null>(null);
-
   const [selectedCounty, setSelectedCounty] = useState<CountyDataPoint | null>(null);
   const [selectedCountyFips, setSelectedCountyFips] = useState<string | null>(null);
   const [methodologyOpen, setMethodologyOpen] = useState(false);
@@ -47,11 +66,25 @@ export default function HomePage() {
 
   const snappedYear = snapYear(year);
 
+  // All-years aggregated state data (keyed by abbr)
+  const allYearsDataByState = useMemo<Map<string, StateDataPoint>>(() => {
+    const byAbbr = new Map<string, StateDataPoint[]>();
+    for (const d of ALL_DATA) {
+      const list = byAbbr.get(d.state) ?? [];
+      list.push(d);
+      byAbbr.set(d.state, list);
+    }
+    const result = new Map<string, StateDataPoint>();
+    for (const [abbr, rows] of byAbbr) result.set(abbr, aggregateState(rows));
+    return result;
+  }, []);
+
   const dataByState = useMemo<Map<string, StateDataPoint>>(() => {
+    if (allYearsMode) return allYearsDataByState;
     return new Map(
       ALL_DATA.filter((d) => d.year === snappedYear).map((d) => [d.state, d])
     );
-  }, [snappedYear]);
+  }, [snappedYear, allYearsMode, allYearsDataByState]);
 
   const nationalTotals = useMemo(() => {
     const entries = [...dataByState.values()];
@@ -68,13 +101,11 @@ export default function HomePage() {
     return m;
   }, []);
 
-  // Click state in national view → open StatePanel
   function handleStateClick(abbr: string) {
     const name = stateNames.get(abbr) ?? abbr;
     setSelectedStateForPanel({ abbr, name });
   }
 
-  // "View counties →" button in StatePanel → drill to county view
   function handleDrillDown() {
     if (!selectedStateForPanel) return;
     setSelectedState(selectedStateForPanel);
@@ -99,10 +130,6 @@ export default function HomePage() {
     if (county) setSelectedCounty(county);
   }
 
-  function handleYearChange(y: number) {
-    setYear(y);
-  }
-
   const showCountyView = !!selectedState;
   const showStatePanel = !showCountyView && !!selectedStateForPanel;
   const showCountyPanel = showCountyView && !!selectedCounty;
@@ -110,6 +137,10 @@ export default function HomePage() {
   const statePanelData = showStatePanel
     ? dataByState.get(selectedStateForPanel!.abbr) ?? null
     : null;
+
+  const yearLabel = allYearsMode
+    ? `${MIN_YEAR}–${MAX_YEAR}`
+    : String(snappedYear);
 
   return (
     <div className="min-h-screen bg-[#0e0a04] text-amber-100 flex flex-col">
@@ -127,7 +158,7 @@ export default function HomePage() {
           </div>
           <button
             onClick={() => setMethodologyOpen(true)}
-            className="flex-shrink-0 mt-1 px-3 py-1.5 rounded border border-amber-800/40 bg-amber-950/20 text-xs text-amber-600/80 hover:border-amber-600/60 hover:text-amber-400 transition-colors font-mono uppercase tracking-wider"
+            className="flex-shrink-0 mt-1 px-3 py-1.5 rounded border border-amber-800/40 bg-amber-950/20 text-xs text-amber-400/80 hover:border-amber-600/60 hover:text-amber-300 transition-colors font-mono uppercase tracking-wider"
           >
             Methodology
           </button>
@@ -135,26 +166,25 @@ export default function HomePage() {
       </header>
 
       <main className="flex-1 flex flex-col max-w-7xl mx-auto w-full px-4 py-4 gap-4">
-        {/* Controls */}
         <CategoryToggle value={category} onChange={setCategory} />
 
         {/* Stats bar */}
         <div className="flex gap-4 flex-wrap">
           {showCountyView ? (
             <StatCard
-              label={`${selectedState!.name} · ${CATEGORY_LABELS[category]} · ${snappedYear}`}
+              label={`${selectedState!.name} · ${CATEGORY_LABELS[category]} · ${yearLabel}`}
               value="county view"
               sub="click any county to see its breakdown"
             />
           ) : (
             <>
               <StatCard
-                label={`${CATEGORY_LABELS[category]} — ${snappedYear}`}
+                label={`${CATEGORY_LABELS[category]} — ${yearLabel}`}
                 value={formatKwh(nationalTotals.total)}
-                sub="estimated across all states in sample"
+                sub={allYearsMode ? `cumulative ${MIN_YEAR}–${MAX_YEAR}` : "estimated across all states in sample"}
               />
               <StatCard
-                label="Enslaved population (sample states)"
+                label={allYearsMode ? "Enslaved population (sum, all years)" : "Enslaved population (sample states)"}
                 value={nationalTotals.population.toLocaleString()}
                 sub={`${nationalTotals.stateCount} states with data`}
               />
@@ -181,6 +211,7 @@ export default function HomePage() {
                   topoData={topoData}
                   category={category}
                   year={snappedYear}
+                  allYearsMode={allYearsMode}
                   selectedCountyFips={selectedCountyFips}
                   onCountyClick={handleCountyClick}
                   onCountyDataUpdate={handleCountyDataUpdate}
@@ -192,49 +223,54 @@ export default function HomePage() {
                   dataByState={dataByState}
                   category={category}
                   year={snappedYear}
+                  allYearsMode={allYearsMode}
                   selectedStateAbbr={selectedStateForPanel?.abbr ?? null}
                   onStateClick={handleStateClick}
                 />
               )
             ) : (
-              <div className="flex items-center justify-center h-80 text-amber-800/50 text-sm">
+              <div className="flex items-center justify-center h-80 text-amber-400/60 text-sm">
                 Loading map…
               </div>
             )}
           </div>
 
-          {/* State panel (national view) */}
           {showStatePanel && statePanelData && (
             <div className="w-80 flex-shrink-0">
               <StatePanel
                 state={statePanelData}
                 category={category}
                 year={snappedYear}
+                allYearsMode={allYearsMode}
                 onDrillDown={handleDrillDown}
                 onClose={() => setSelectedStateForPanel(null)}
               />
             </div>
           )}
 
-          {/* County detail panel (county view) */}
           {showCountyPanel && selectedCounty && (
             <div className="w-80 flex-shrink-0">
               <CountyPanel
                 county={selectedCounty}
                 category={category}
                 year={snappedYear}
+                allYearsMode={allYearsMode}
                 onClose={() => { setSelectedCounty(null); setSelectedCountyFips(null); }}
               />
             </div>
           )}
         </div>
 
-        {/* Year slider */}
+        {/* Year slider + All Years toggle */}
         <div className="rounded-lg border border-amber-900/30 bg-[#120d05]">
-          <YearSlider year={year} onChange={handleYearChange} />
+          <YearSlider
+            year={year}
+            onChange={setYear}
+            allYearsMode={allYearsMode}
+            onAllYearsToggle={() => setAllYearsMode((m) => !m)}
+          />
         </div>
 
-        {/* Footnotes */}
         <div className="text-sm text-amber-400/70 border-t border-amber-900/20 pt-3 space-y-1.5">
           <p>
             <strong className="text-amber-400/90">Historical boundaries:</strong> This map uses

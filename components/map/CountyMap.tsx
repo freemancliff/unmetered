@@ -18,6 +18,7 @@ interface Props {
   topoData: any;
   category: DisplayCategory;
   year: number;
+  allYearsMode?: boolean;
   selectedCountyFips?: string | null;
   onCountyClick: (county: CountyDataPoint) => void;
   onCountyDataUpdate?: (county: CountyDataPoint | null) => void;
@@ -33,6 +34,7 @@ export default function CountyMap({
   topoData,
   category,
   year,
+  allYearsMode,
   selectedCountyFips,
   onCountyClick,
   onCountyDataUpdate,
@@ -77,13 +79,28 @@ export default function CountyMap({
     return { projection: proj, pathGenerator: geoPath(proj) };
   }, [stateCounties]);
 
-  // Index county data by fips for the selected year
+  // Index county data by fips — single year or all-years aggregate
   const dataByFips = useMemo<Map<string, CountyDataPoint>>(() => {
     if (!countyData) return new Map();
-    return new Map(
-      countyData.filter((d) => d.year === year).map((d) => [d.county_fips, d])
-    );
-  }, [countyData, year]);
+    if (!allYearsMode) {
+      return new Map(countyData.filter((d) => d.year === year).map((d) => [d.county_fips, d]));
+    }
+    // Aggregate all years per county
+    const byFips = new Map<string, CountyDataPoint>();
+    for (const d of countyData) {
+      const existing = byFips.get(d.county_fips);
+      if (!existing) {
+        byFips.set(d.county_fips, { ...d, energy_kwh: { ...d.energy_kwh }, population_estimate: d.population_estimate });
+      } else {
+        existing.energy_kwh.productive += d.energy_kwh.productive;
+        existing.energy_kwh.resistance += d.energy_kwh.resistance;
+        existing.energy_kwh.conflict += d.energy_kwh.conflict;
+        existing.energy_kwh.foreclosed += d.energy_kwh.foreclosed;
+        existing.population_estimate += d.population_estimate;
+      }
+    }
+    return byFips;
+  }, [countyData, year, allYearsMode]);
 
   // When the selected county's data changes (year change), notify parent so the panel updates
   const onCountyDataUpdateRef = useRef(onCountyDataUpdate);

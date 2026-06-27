@@ -9,6 +9,7 @@ interface Props {
   state: StateDataPoint;
   category: DisplayCategory;
   year: number;
+  allYearsMode?: boolean;
   onDrillDown: () => void;
   onClose: () => void;
 }
@@ -26,7 +27,7 @@ const CONFIDENCE_COLORS = {
   modeled: "text-orange-400 bg-orange-950/40 border-orange-700/50",
 };
 
-export default function StatePanel({ state, category, year, onDrillDown, onClose }: Props) {
+export default function StatePanel({ state, category, year, allYearsMode, onDrillDown, onClose }: Props) {
   const total = totalEnergy(state.energy_kwh);
 
   return (
@@ -35,7 +36,7 @@ export default function StatePanel({ state, category, year, onDrillDown, onClose
       <div className="px-5 pt-5 pb-3 border-b border-amber-900/30 flex items-start justify-between gap-3">
         <div>
           <h2 className="text-xl font-bold text-amber-100 leading-tight">{state.state_name}</h2>
-          <p className="text-sm text-amber-400/90 mt-1">{year}</p>
+          <p className="text-sm text-amber-400/90 mt-1">{allYearsMode ? "1615–1865 · All Years" : year}</p>
         </div>
         <button
           onClick={onClose}

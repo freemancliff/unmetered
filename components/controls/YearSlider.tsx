@@ -30,9 +30,11 @@ const ERAS = [
 interface Props {
   year: number;
   onChange: (year: number) => void;
+  allYearsMode: boolean;
+  onAllYearsToggle: () => void;
 }
 
-export default function YearSlider({ year, onChange }: Props) {
+export default function YearSlider({ year, onChange, allYearsMode, onAllYearsToggle }: Props) {
   const [playing, setPlaying] = useState(false);
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const yearRef = useRef(year);
@@ -63,14 +65,15 @@ export default function YearSlider({ year, onChange }: Props) {
   return (
     <div className="w-full px-4 py-3 space-y-3">
       <div className="flex items-center justify-between gap-4">
-        <div className="flex items-baseline gap-3">
-          {/* Play / pause button */}
+        <div className="flex items-center gap-3">
+          {/* Play / pause button — disabled in all-years mode */}
           <button
             onClick={() => {
               if (year >= MAX_YEAR) onChange(MIN_YEAR);
               setPlaying((p) => !p);
             }}
-            className="w-8 h-8 flex items-center justify-center rounded border border-amber-700/50 bg-amber-950/30 text-amber-400 hover:border-amber-500 hover:text-amber-200 transition-colors flex-shrink-0"
+            disabled={allYearsMode}
+            className="w-8 h-8 flex items-center justify-center rounded border border-amber-700/50 bg-amber-950/30 text-amber-400 hover:border-amber-500 hover:text-amber-200 transition-colors flex-shrink-0 disabled:opacity-30 disabled:cursor-not-allowed"
             aria-label={playing ? "Pause" : "Play timeline"}
             title={playing ? "Pause" : "Play through years"}
           >
@@ -83,14 +86,35 @@ export default function YearSlider({ year, onChange }: Props) {
               <span className="border-l-[7px] border-l-current border-y-[4px] border-y-transparent ml-0.5" />
             )}
           </button>
-          <span className="font-mono text-2xl font-bold text-amber-200 tabular-nums">{year}</span>
+          {allYearsMode ? (
+            <span className="font-mono text-2xl font-bold text-amber-400 tabular-nums tracking-tight">
+              {MIN_YEAR}–{MAX_YEAR}
+            </span>
+          ) : (
+            <span className="font-mono text-2xl font-bold text-amber-200 tabular-nums">{year}</span>
+          )}
         </div>
-        {era && (
-          <span className="text-sm text-amber-400/80 italic text-right">{era.label}</span>
-        )}
+        <div className="flex items-center gap-3">
+          {!allYearsMode && era && (
+            <span className="text-sm text-amber-400/80 italic">{era.label}</span>
+          )}
+          {/* All Years toggle */}
+          <button
+            onClick={() => { onAllYearsToggle(); setPlaying(false); }}
+            className={[
+              "px-3 py-1 rounded text-xs font-mono uppercase tracking-wider border transition-all flex-shrink-0",
+              allYearsMode
+                ? "bg-amber-700/40 border-amber-500/60 text-amber-200"
+                : "bg-amber-950/30 border-amber-800/40 text-amber-500/80 hover:border-amber-600/60 hover:text-amber-300",
+            ].join(" ")}
+            title={allYearsMode ? "Switch to single-year view" : "Show totals across all years (1615–1865)"}
+          >
+            {allYearsMode ? "All Years ✓" : "All Years"}
+          </button>
+        </div>
       </div>
 
-      <div className="relative">
+      <div className={`relative ${allYearsMode ? "opacity-30 pointer-events-none" : ""}`}>
         <Slider
           min={MIN_YEAR}
           max={MAX_YEAR}
@@ -118,7 +142,7 @@ export default function YearSlider({ year, onChange }: Props) {
         </div>
       </div>
 
-      <div className="flex justify-between text-xs text-amber-500/80 font-mono">
+      <div className={`flex justify-between text-xs text-amber-500/80 font-mono ${allYearsMode ? "opacity-30" : ""}`}>
         <span>{MIN_YEAR}</span>
         <span>{MAX_YEAR}</span>
       </div>
