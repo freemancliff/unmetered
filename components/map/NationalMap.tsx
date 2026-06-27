@@ -40,16 +40,26 @@ export default function NationalMap({ topoData, dataByState, category, year, onS
     return (feature(topoData, topoData.objects.states as GeometryCollection) as any as FeatureCollection).features;
   }, [topoData]);
 
+  // Relative scale: max across all states currently shown
+  const maxValue = useMemo(() => {
+    let m = 0;
+    for (const point of dataByState.values()) {
+      const v = getCategoryValue(point.energy_kwh, category);
+      if (v > m) m = v;
+    }
+    return m;
+  }, [dataByState, category]);
+
   const statePaths = useMemo(() =>
     states.map((geo) => {
       const fips = String(geo.id).padStart(2, "0");
       const abbr = FIPS_TO_ABBR[fips];
       const point = abbr ? dataByState.get(abbr) : undefined;
       const value = point ? getCategoryValue(point.energy_kwh, category) : 0;
-      const fill = getColor(value, category);
+      const fill = getColor(value, maxValue);
       return { fips, abbr, geo, fill, value, point };
     }),
-    [states, dataByState, category]
+    [states, dataByState, category, maxValue]
   );
 
   const hoveredState = hoveredFips ? statePaths.find((s) => s.fips === hoveredFips) : null;
@@ -159,7 +169,7 @@ export default function NationalMap({ topoData, dataByState, category, year, onS
 
       {/* Legend */}
       <div className="mt-4 px-4">
-        <ColorLegend category={category} />
+        <ColorLegend maxValue={maxValue} />
       </div>
     </div>
   );

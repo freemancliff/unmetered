@@ -2,11 +2,11 @@
 
 import { useMemo } from "react";
 import { interpolateYlOrBr } from "d3-scale-chromatic";
-import type { DisplayCategory } from "@/data/types";
 import { getLegendTicks, formatKwh } from "@/lib/colorScale";
 
 interface Props {
-  category: DisplayCategory;
+  maxValue: number;
+  label?: string;
 }
 
 const GRADIENT_STOPS = Array.from({ length: 10 }, (_, i) => ({
@@ -14,15 +14,15 @@ const GRADIENT_STOPS = Array.from({ length: 10 }, (_, i) => ({
   color: interpolateYlOrBr(i / 9),
 }));
 
-export default function ColorLegend({ category }: Props) {
-  const ticks = useMemo(() => getLegendTicks(category, 5), [category]);
+export default function ColorLegend({ maxValue, label }: Props) {
+  const ticks = useMemo(() => getLegendTicks(maxValue, 5), [maxValue]);
 
-  const gradientId = `legend-gradient-${category}`;
+  const gradientId = "legend-gradient";
 
   return (
     <div className="flex items-center gap-3">
       <span className="text-[10px] text-amber-700/60 font-mono uppercase tracking-wider whitespace-nowrap">
-        Estimated energy (kWh)
+        {label ?? "Estimated energy (kWh)"}
       </span>
       <svg width={200} height={28} aria-label="Color scale legend">
         <defs>

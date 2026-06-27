@@ -1,10 +1,12 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import { Slider } from "@/components/ui/slider";
 
 const MIN_YEAR = 1790;
 const MAX_YEAR = 1865;
 const STEP = 5;
+const PLAY_INTERVAL_MS = 800;
 
 const ERAS = [
   { year: 1790, label: "Constitutional era" },
@@ -23,15 +25,61 @@ interface Props {
 }
 
 export default function YearSlider({ year, onChange }: Props) {
-  const pct = ((year - MIN_YEAR) / (MAX_YEAR - MIN_YEAR)) * 100;
+  const [playing, setPlaying] = useState(false);
+  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const yearRef = useRef(year);
+  yearRef.current = year;
+
+  useEffect(() => {
+    if (!playing) {
+      if (intervalRef.current) clearInterval(intervalRef.current);
+      return;
+    }
+    intervalRef.current = setInterval(() => {
+      const next = yearRef.current + STEP;
+      if (next > MAX_YEAR) {
+        setPlaying(false);
+      } else {
+        onChange(next);
+      }
+    }, PLAY_INTERVAL_MS);
+    return () => { if (intervalRef.current) clearInterval(intervalRef.current); };
+  }, [playing, onChange]);
+
+  // Stop playback when year reaches the end
+  useEffect(() => {
+    if (year >= MAX_YEAR && playing) setPlaying(false);
+  }, [year, playing]);
+
   const era = [...ERAS].reverse().find((e) => year >= e.year);
 
   return (
     <div className="w-full px-4 py-3 space-y-3">
-      <div className="flex items-baseline justify-between">
-        <span className="font-mono text-2xl font-bold text-amber-200 tabular-nums">{year}</span>
+      <div className="flex items-center justify-between gap-4">
+        <div className="flex items-baseline gap-3">
+          {/* Play / pause button */}
+          <button
+            onClick={() => {
+              if (year >= MAX_YEAR) onChange(MIN_YEAR);
+              setPlaying((p) => !p);
+            }}
+            className="w-7 h-7 flex items-center justify-center rounded border border-amber-800/40 bg-amber-950/30 text-amber-500 hover:border-amber-600 hover:text-amber-300 transition-colors flex-shrink-0"
+            aria-label={playing ? "Pause" : "Play timeline"}
+            title={playing ? "Pause" : "Play through years"}
+          >
+            {playing ? (
+              <span className="flex gap-0.5">
+                <span className="w-[3px] h-3 bg-current rounded-sm" />
+                <span className="w-[3px] h-3 bg-current rounded-sm" />
+              </span>
+            ) : (
+              <span className="border-l-[7px] border-l-current border-y-[4px] border-y-transparent ml-0.5" />
+            )}
+          </button>
+          <span className="font-mono text-2xl font-bold text-amber-200 tabular-nums">{year}</span>
+        </div>
         {era && (
-          <span className="text-xs text-amber-700/70 italic">{era.label}</span>
+          <span className="text-xs text-amber-700/70 italic text-right">{era.label}</span>
         )}
       </div>
 
@@ -41,7 +89,10 @@ export default function YearSlider({ year, onChange }: Props) {
           max={MAX_YEAR}
           step={STEP}
           value={[year]}
-          onValueChange={(vals) => onChange(Array.isArray(vals) ? vals[0] : vals)}
+          onValueChange={(vals) => {
+            setPlaying(false);
+            onChange(Array.isArray(vals) ? vals[0] : vals);
+          }}
           className="w-full"
         />
         {/* Era tick marks */}

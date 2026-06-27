@@ -27,7 +27,9 @@ export default function HomePage() {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [topoData, setTopoData] = useState<any>(null);
   const [selectedState, setSelectedState] = useState<{ abbr: string; name: string } | null>(null);
+  // We store the full county object; CountyMap passes the updated object on year change
   const [selectedCounty, setSelectedCounty] = useState<CountyDataPoint | null>(null);
+  const [selectedCountyFips, setSelectedCountyFips] = useState<string | null>(null);
 
   // Load TopoJSON (both states and counties come from the same file)
   useEffect(() => {
@@ -64,17 +66,29 @@ export default function HomePage() {
     const name = stateNames.get(abbr) ?? abbr;
     setSelectedState({ abbr, name });
     setSelectedCounty(null);
+    setSelectedCountyFips(null);
   }
 
   function handleBack() {
     setSelectedState(null);
     setSelectedCounty(null);
+    setSelectedCountyFips(null);
   }
 
-  // When year changes, close the county panel since its data is year-specific
+  function handleCountyClick(county: CountyDataPoint) {
+    setSelectedCounty(county);
+    setSelectedCountyFips(county.county_fips);
+  }
+
+  // When CountyMap updates the live data for the selected county (year change), sync the panel
+  function handleCountyDataUpdate(county: CountyDataPoint | null) {
+    if (county) setSelectedCounty(county);
+  }
+
+  // Year change: keep county panel open — CountyMap/Panel re-derive from snappedYear.
+  // The panel will show updated data for the new year automatically.
   function handleYearChange(y: number) {
     setYear(y);
-    setSelectedCounty(null);
   }
 
   const showCountyView = !!selectedState;
@@ -134,7 +148,9 @@ export default function HomePage() {
                   topoData={topoData}
                   category={category}
                   year={snappedYear}
-                  onCountyClick={setSelectedCounty}
+                  selectedCountyFips={selectedCountyFips}
+                  onCountyClick={handleCountyClick}
+                  onCountyDataUpdate={handleCountyDataUpdate}
                   onBack={handleBack}
                 />
               ) : (
@@ -145,6 +161,7 @@ export default function HomePage() {
                   year={snappedYear}
                   onStateClick={handleStateClick}
                 />
+
               )
             ) : (
               <div className="flex items-center justify-center h-80 text-amber-800/50 text-sm">
@@ -160,7 +177,7 @@ export default function HomePage() {
                 county={selectedCounty}
                 category={category}
                 year={snappedYear}
-                onClose={() => setSelectedCounty(null)}
+                onClose={() => { setSelectedCounty(null); setSelectedCountyFips(null); }}
               />
             </div>
           )}

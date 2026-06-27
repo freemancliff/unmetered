@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, useEffect } from "react";
+import { useMemo, useState, useEffect, useRef } from "react";
 import { geoAlbers, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import type { GeometryCollection } from "topojson-specification";
@@ -18,7 +18,9 @@ interface Props {
   topoData: any;
   category: DisplayCategory;
   year: number;
+  selectedCountyFips?: string | null;
   onCountyClick: (county: CountyDataPoint) => void;
+  onCountyDataUpdate?: (county: CountyDataPoint | null) => void;
   onBack: () => void;
 }
 
@@ -31,7 +33,9 @@ export default function CountyMap({
   topoData,
   category,
   year,
+  selectedCountyFips,
   onCountyClick,
+  onCountyDataUpdate,
   onBack,
 }: Props) {
   const [countyData, setCountyData] = useState<CountyDataPoint[] | null>(null);
@@ -81,6 +85,24 @@ export default function CountyMap({
     );
   }, [countyData, year]);
 
+  // When the selected county's data changes (year change), notify parent so the panel updates
+  const onCountyDataUpdateRef = useRef(onCountyDataUpdate);
+  onCountyDataUpdateRef.current = onCountyDataUpdate;
+  useEffect(() => {
+    if (!selectedCountyFips || !onCountyDataUpdateRef.current) return;
+    onCountyDataUpdateRef.current(dataByFips.get(selectedCountyFips) ?? null);
+  }, [dataByFips, selectedCountyFips]);
+
+  // Relative scale: max across all counties in this state for this year/category
+  const maxValue = useMemo(() => {
+    let m = 0;
+    for (const point of dataByFips.values()) {
+      const v = getCategoryValue(point.energy_kwh, category);
+      if (v > m) m = v;
+    }
+    return m;
+  }, [dataByFips, category]);
+
   const hoveredCounty = hoveredFips
     ? { fips: hoveredFips, point: dataByFips.get(hoveredFips) }
     : null;
@@ -115,19 +137,20 @@ export default function CountyMap({
           const fips = String(geo.id).padStart(5, "0");
           const point = dataByFips.get(fips);
           const value = point ? getCategoryValue(point.energy_kwh, category) : 0;
-          const fill = getColor(value, category);
+          const fill = getColor(value, maxValue);
           const d = pathGenerator!(geo);
           if (!d) return null;
 
+          const isSelected = fips === selectedCountyFips;
           return (
             <path
               key={fips}
               d={d}
               fill={fill}
-              stroke="#2a2318"
-              strokeWidth={hoveredFips === fips ? 1.5 : 0.4}
+              stroke={isSelected ? "#f5c842" : "#2a2318"}
+              strokeWidth={isSelected ? 2 : hoveredFips === fips ? 1.5 : 0.4}
               className="cursor-pointer"
-              style={{ opacity: hoveredFips && hoveredFips !== fips ? 0.8 : 1 }}
+              style={{ opacity: hoveredFips && hoveredFips !== fips && !isSelected ? 0.8 : 1 }}
               onMouseEnter={(e) => {
                 setHoveredFips(fips);
                 const svg = e.currentTarget.closest("svg")!;
@@ -182,7 +205,7 @@ export default function CountyMap({
       </svg>
 
       <div className="mt-2 px-4">
-        <ColorLegend category={category} />
+        <ColorLegend maxValue={maxValue} label={`Estimated energy (kWh) — relative to ${stateName}`} />
       </div>
     </div>
   );
