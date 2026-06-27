@@ -26,6 +26,7 @@ export interface CountyDataPoint {
   county_fips: string;
   county_name: string;
   state: string;
+  state_name: string;
   year: number;
   energy_kwh: EnergyBreakdown;
   population_estimate: number;

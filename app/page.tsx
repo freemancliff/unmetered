@@ -1,10 +1,11 @@
 "use client";
 
 import { useState, useMemo, useEffect } from "react";
-import type { Topology } from "topojson-specification";
-import type { DisplayCategory, StateDataPoint } from "@/data/types";
-import { getCategoryValue, CATEGORY_LABELS, CATEGORY_DESCRIPTIONS } from "@/data/types";
+import type { DisplayCategory, StateDataPoint, CountyDataPoint } from "@/data/types";
+import { getCategoryValue, CATEGORY_LABELS } from "@/data/types";
 import NationalMap from "@/components/map/NationalMap";
+import CountyMap from "@/components/map/CountyMap";
+import CountyPanel from "@/components/map/CountyPanel";
 import YearSlider from "@/components/controls/YearSlider";
 import CategoryToggle from "@/components/controls/CategoryToggle";
 import SampleDataBanner from "@/components/SampleDataBanner";
@@ -14,26 +15,34 @@ import sampleData from "@/data/sample/states-sample.json";
 const ALL_DATA = sampleData as StateDataPoint[];
 const AVAILABLE_YEARS = [...new Set(ALL_DATA.map((d) => d.year))].sort((a, b) => a - b);
 
+function snapYear(year: number) {
+  return AVAILABLE_YEARS.reduce((prev, y) =>
+    Math.abs(y - year) < Math.abs(prev - year) ? y : prev
+  );
+}
+
 export default function HomePage() {
   const [year, setYear] = useState(1850);
   const [category, setCategory] = useState<DisplayCategory>("total");
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [topoData, setTopoData] = useState<any>(null);
+  const [selectedState, setSelectedState] = useState<{ abbr: string; name: string } | null>(null);
+  const [selectedCounty, setSelectedCounty] = useState<CountyDataPoint | null>(null);
 
+  // Load TopoJSON (both states and counties come from the same file)
   useEffect(() => {
-    fetch("/topojson/states-10m.json")
+    fetch("/topojson/counties-10m.json")
       .then((r) => r.json())
       .then(setTopoData);
   }, []);
 
+  const snappedYear = snapYear(year);
+
   const dataByState = useMemo<Map<string, StateDataPoint>>(() => {
-    const snapped = AVAILABLE_YEARS.reduce((prev, y) =>
-      Math.abs(y - year) < Math.abs(prev - year) ? y : prev
-    );
     return new Map(
-      ALL_DATA.filter((d) => d.year === snapped).map((d) => [d.state, d])
+      ALL_DATA.filter((d) => d.year === snappedYear).map((d) => [d.state, d])
     );
-  }, [year]);
+  }, [snappedYear]);
 
   const nationalTotals = useMemo(() => {
     const entries = [...dataByState.values()];
@@ -44,12 +53,39 @@ export default function HomePage() {
     };
   }, [dataByState, category]);
 
+  // State name lookup for the breadcrumb
+  const stateNames = useMemo(() => {
+    const m = new Map<string, string>();
+    for (const d of ALL_DATA) m.set(d.state, d.state_name);
+    return m;
+  }, []);
+
+  function handleStateClick(abbr: string) {
+    const name = stateNames.get(abbr) ?? abbr;
+    setSelectedState({ abbr, name });
+    setSelectedCounty(null);
+  }
+
+  function handleBack() {
+    setSelectedState(null);
+    setSelectedCounty(null);
+  }
+
+  // When year changes, close the county panel since its data is year-specific
+  function handleYearChange(y: number) {
+    setYear(y);
+    setSelectedCounty(null);
+  }
+
+  const showCountyView = !!selectedState;
+  const showPanel = !!selectedCounty;
+
   return (
     <div className="min-h-screen bg-[#0e0a04] text-amber-100 flex flex-col">
       <SampleDataBanner />
 
       <header className="px-6 py-5 border-b border-amber-900/30">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h1 className="text-2xl font-bold tracking-tight text-amber-100">Unmetered</h1>
           <p className="text-sm text-amber-700/70 mt-1 max-w-2xl">
             Estimating the energy extracted from enslaved Africans in building the United States —
@@ -59,50 +95,88 @@ export default function HomePage() {
         </div>
       </header>
 
-      <main className="flex-1 flex flex-col max-w-6xl mx-auto w-full px-4 py-4 gap-4">
-        <div className="flex flex-col sm:flex-row gap-6 sm:items-start">
-          <div className="flex-1 min-w-0">
-            <CategoryToggle value={category} onChange={setCategory} />
-          </div>
-        </div>
+      <main className="flex-1 flex flex-col max-w-7xl mx-auto w-full px-4 py-4 gap-4">
+        {/* Controls */}
+        <CategoryToggle value={category} onChange={setCategory} />
 
+        {/* Stats bar — national or state level */}
         <div className="flex gap-4 flex-wrap">
-          <StatCard
-            label={`${CATEGORY_LABELS[category]} — ${year}`}
-            value={formatKwh(nationalTotals.total)}
-            sub="estimated across all states in sample"
-          />
-          <StatCard
-            label="Enslaved population (sample states)"
-            value={nationalTotals.population.toLocaleString()}
-            sub={`${nationalTotals.stateCount} states with data`}
-          />
-        </div>
-
-        <div className="rounded-lg border border-amber-900/30 bg-[#120d05] overflow-hidden">
-          {topoData ? (
-            <NationalMap
-              topoData={topoData}
-              dataByState={dataByState}
-              category={category}
-              year={year}
+          {showCountyView ? (
+            <StatCard
+              label={`${selectedState!.name} · ${CATEGORY_LABELS[category]} · ${snappedYear}`}
+              value="county view"
+              sub="click any county to see its breakdown"
             />
           ) : (
-            <div className="flex items-center justify-center h-80 text-amber-800/50 text-sm">
-              Loading map…
+            <>
+              <StatCard
+                label={`${CATEGORY_LABELS[category]} — ${snappedYear}`}
+                value={formatKwh(nationalTotals.total)}
+                sub="estimated across all states in sample"
+              />
+              <StatCard
+                label="Enslaved population (sample states)"
+                value={nationalTotals.population.toLocaleString()}
+                sub={`${nationalTotals.stateCount} states with data`}
+              />
+            </>
+          )}
+        </div>
+
+        {/* Map + optional county panel side-by-side */}
+        <div className={`flex gap-0 rounded-lg border border-amber-900/30 bg-[#120d05] overflow-hidden ${showPanel ? "min-h-[520px]" : ""}`}>
+          <div className={`flex-1 min-w-0 ${showPanel ? "border-r border-amber-900/30" : ""}`}>
+            {topoData ? (
+              showCountyView ? (
+                <CountyMap
+                  stateAbbr={selectedState!.abbr}
+                  stateName={selectedState!.name}
+                  topoData={topoData}
+                  category={category}
+                  year={snappedYear}
+                  onCountyClick={setSelectedCounty}
+                  onBack={handleBack}
+                />
+              ) : (
+                <NationalMap
+                  topoData={topoData}
+                  dataByState={dataByState}
+                  category={category}
+                  year={snappedYear}
+                  onStateClick={handleStateClick}
+                />
+              )
+            ) : (
+              <div className="flex items-center justify-center h-80 text-amber-800/50 text-sm">
+                Loading map…
+              </div>
+            )}
+          </div>
+
+          {/* County detail panel */}
+          {showPanel && selectedCounty && (
+            <div className="w-80 flex-shrink-0">
+              <CountyPanel
+                county={selectedCounty}
+                category={category}
+                year={snappedYear}
+                onClose={() => setSelectedCounty(null)}
+              />
             </div>
           )}
         </div>
 
+        {/* Year slider */}
         <div className="rounded-lg border border-amber-900/30 bg-[#120d05]">
-          <YearSlider year={year} onChange={setYear} />
+          <YearSlider year={year} onChange={handleYearChange} />
         </div>
 
+        {/* Footnotes */}
         <div className="text-[10px] text-amber-900/60 border-t border-amber-900/20 pt-3 space-y-1">
           <p>
             <strong className="text-amber-800/60">Historical boundaries:</strong> This map uses
-            modern state boundaries. County/state lines changed significantly between 1790–1865.
-            County drill-down with proper historical boundaries is Phase 2–3.
+            modern boundaries. County/state lines changed significantly 1790–1865. Historical
+            boundary crosswalk is planned for a later phase.
           </p>
           <p>
             <strong className="text-amber-800/60">Modeling rubric:</strong> Productive energy =
