@@ -6,6 +6,8 @@ import { getCategoryValue, CATEGORY_LABELS } from "@/data/types";
 import NationalMap from "@/components/map/NationalMap";
 import CountyMap from "@/components/map/CountyMap";
 import CountyPanel from "@/components/map/CountyPanel";
+import StatePanel from "@/components/map/StatePanel";
+import MethodologyDrawer from "@/components/map/MethodologyDrawer";
 import YearSlider from "@/components/controls/YearSlider";
 import CategoryToggle from "@/components/controls/CategoryToggle";
 import SampleDataBanner from "@/components/SampleDataBanner";
@@ -26,12 +28,17 @@ export default function HomePage() {
   const [category, setCategory] = useState<DisplayCategory>("total");
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [topoData, setTopoData] = useState<any>(null);
+
+  // National view: selected state opens StatePanel (not county drill-down)
+  const [selectedStateForPanel, setSelectedStateForPanel] = useState<{ abbr: string; name: string } | null>(null);
+
+  // County view: after clicking "View counties" in StatePanel
   const [selectedState, setSelectedState] = useState<{ abbr: string; name: string } | null>(null);
-  // We store the full county object; CountyMap passes the updated object on year change
+
   const [selectedCounty, setSelectedCounty] = useState<CountyDataPoint | null>(null);
   const [selectedCountyFips, setSelectedCountyFips] = useState<string | null>(null);
+  const [methodologyOpen, setMethodologyOpen] = useState(false);
 
-  // Load TopoJSON (both states and counties come from the same file)
   useEffect(() => {
     fetch("/topojson/counties-10m.json")
       .then((r) => r.json())
@@ -55,22 +62,30 @@ export default function HomePage() {
     };
   }, [dataByState, category]);
 
-  // State name lookup for the breadcrumb
   const stateNames = useMemo(() => {
     const m = new Map<string, string>();
     for (const d of ALL_DATA) m.set(d.state, d.state_name);
     return m;
   }, []);
 
+  // Click state in national view → open StatePanel
   function handleStateClick(abbr: string) {
     const name = stateNames.get(abbr) ?? abbr;
-    setSelectedState({ abbr, name });
+    setSelectedStateForPanel({ abbr, name });
+  }
+
+  // "View counties →" button in StatePanel → drill to county view
+  function handleDrillDown() {
+    if (!selectedStateForPanel) return;
+    setSelectedState(selectedStateForPanel);
+    setSelectedStateForPanel(null);
     setSelectedCounty(null);
     setSelectedCountyFips(null);
   }
 
   function handleBack() {
     setSelectedState(null);
+    setSelectedStateForPanel(null);
     setSelectedCounty(null);
     setSelectedCountyFips(null);
   }
@@ -80,32 +95,42 @@ export default function HomePage() {
     setSelectedCountyFips(county.county_fips);
   }
 
-  // When CountyMap updates the live data for the selected county (year change), sync the panel
   function handleCountyDataUpdate(county: CountyDataPoint | null) {
     if (county) setSelectedCounty(county);
   }
 
-  // Year change: keep county panel open — CountyMap/Panel re-derive from snappedYear.
-  // The panel will show updated data for the new year automatically.
   function handleYearChange(y: number) {
     setYear(y);
   }
 
   const showCountyView = !!selectedState;
-  const showPanel = !!selectedCounty;
+  const showStatePanel = !showCountyView && !!selectedStateForPanel;
+  const showCountyPanel = showCountyView && !!selectedCounty;
+
+  const statePanelData = showStatePanel
+    ? dataByState.get(selectedStateForPanel!.abbr) ?? null
+    : null;
 
   return (
     <div className="min-h-screen bg-[#0e0a04] text-amber-100 flex flex-col">
       <SampleDataBanner />
 
       <header className="px-6 py-5 border-b border-amber-900/30">
-        <div className="max-w-7xl mx-auto">
-          <h1 className="text-2xl font-bold tracking-tight text-amber-100">Unmetered</h1>
-          <p className="text-sm text-amber-700/70 mt-1 max-w-2xl">
-            Estimating the energy extracted from enslaved Africans in building the United States —
-            by county, by year, across four dimensions.{" "}
-            <span className="text-amber-800/50">A project of the Young People&apos;s Project.</span>
-          </p>
+        <div className="max-w-7xl mx-auto flex items-start justify-between gap-4">
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight text-amber-100">Unmetered</h1>
+            <p className="text-sm text-amber-700/70 mt-1 max-w-2xl">
+              Estimating the energy extracted from enslaved Africans in building the United States —
+              by county, by year, across four dimensions.{" "}
+              <span className="text-amber-800/50">A project of the Young People&apos;s Project.</span>
+            </p>
+          </div>
+          <button
+            onClick={() => setMethodologyOpen(true)}
+            className="flex-shrink-0 mt-1 px-3 py-1.5 rounded border border-amber-800/40 bg-amber-950/20 text-xs text-amber-600/80 hover:border-amber-600/60 hover:text-amber-400 transition-colors font-mono uppercase tracking-wider"
+          >
+            Methodology
+          </button>
         </div>
       </header>
 
@@ -113,7 +138,7 @@ export default function HomePage() {
         {/* Controls */}
         <CategoryToggle value={category} onChange={setCategory} />
 
-        {/* Stats bar — national or state level */}
+        {/* Stats bar */}
         <div className="flex gap-4 flex-wrap">
           {showCountyView ? (
             <StatCard
@@ -137,9 +162,17 @@ export default function HomePage() {
           )}
         </div>
 
-        {/* Map + optional county panel side-by-side */}
-        <div className={`flex gap-0 rounded-lg border border-amber-900/30 bg-[#120d05] overflow-hidden ${showPanel ? "min-h-[520px]" : ""}`}>
-          <div className={`flex-1 min-w-0 ${showPanel ? "border-r border-amber-900/30" : ""}`}>
+        {/* Map + optional side panel */}
+        <div
+          className={`flex gap-0 rounded-lg border border-amber-900/30 bg-[#120d05] overflow-hidden ${
+            showStatePanel || showCountyPanel ? "min-h-[520px]" : ""
+          }`}
+        >
+          <div
+            className={`flex-1 min-w-0 ${
+              showStatePanel || showCountyPanel ? "border-r border-amber-900/30" : ""
+            }`}
+          >
             {topoData ? (
               showCountyView ? (
                 <CountyMap
@@ -159,9 +192,9 @@ export default function HomePage() {
                   dataByState={dataByState}
                   category={category}
                   year={snappedYear}
+                  selectedStateAbbr={selectedStateForPanel?.abbr ?? null}
                   onStateClick={handleStateClick}
                 />
-
               )
             ) : (
               <div className="flex items-center justify-center h-80 text-amber-800/50 text-sm">
@@ -170,8 +203,21 @@ export default function HomePage() {
             )}
           </div>
 
-          {/* County detail panel */}
-          {showPanel && selectedCounty && (
+          {/* State panel (national view) */}
+          {showStatePanel && statePanelData && (
+            <div className="w-80 flex-shrink-0">
+              <StatePanel
+                state={statePanelData}
+                category={category}
+                year={snappedYear}
+                onDrillDown={handleDrillDown}
+                onClose={() => setSelectedStateForPanel(null)}
+              />
+            </div>
+          )}
+
+          {/* County detail panel (county view) */}
+          {showCountyPanel && selectedCounty && (
             <div className="w-80 flex-shrink-0">
               <CountyPanel
                 county={selectedCounty}
@@ -203,6 +249,8 @@ export default function HomePage() {
           </p>
         </div>
       </main>
+
+      <MethodologyDrawer open={methodologyOpen} onClose={() => setMethodologyOpen(false)} />
     </div>
   );
 }

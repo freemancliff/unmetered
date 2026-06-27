@@ -17,13 +17,14 @@ interface Props {
   dataByState: Map<string, StateDataPoint>;
   category: DisplayCategory;
   year: number;
+  selectedStateAbbr?: string | null;
   onStateClick?: (abbr: string) => void;
 }
 
 const WIDTH = 960;
 const HEIGHT = 580;
 
-export default function NationalMap({ topoData, dataByState, category, year, onStateClick }: Props) {
+export default function NationalMap({ topoData, dataByState, category, year, selectedStateAbbr, onStateClick }: Props) {
   const [hoveredFips, setHoveredFips] = useState<string | null>(null);
   const [tooltipPos, setTooltipPos] = useState({ x: 0, y: 0 });
 
@@ -80,10 +81,10 @@ export default function NationalMap({ topoData, dataByState, category, year, onS
               key={fips}
               d={d}
               fill={fill}
-              stroke="#2a2318"
-              strokeWidth={hoveredFips === fips ? 1.5 : 0.5}
+              stroke={abbr && abbr === selectedStateAbbr ? "#f5c842" : "#2a2318"}
+              strokeWidth={abbr && abbr === selectedStateAbbr ? 2 : hoveredFips === fips ? 1.5 : 0.5}
               className="cursor-pointer transition-opacity"
-              style={{ opacity: hoveredFips && hoveredFips !== fips ? 0.75 : 1 }}
+              style={{ opacity: hoveredFips && hoveredFips !== fips && abbr !== selectedStateAbbr ? 0.75 : 1 }}
               onMouseEnter={(e) => {
                 setHoveredFips(fips);
                 const svg = e.currentTarget.closest("svg")!;
