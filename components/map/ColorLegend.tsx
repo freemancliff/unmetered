@@ -21,7 +21,7 @@ export default function ColorLegend({ maxValue, label }: Props) {
 
   return (
     <div className="flex items-center gap-3">
-      <span className="text-[10px] text-amber-700/60 font-mono uppercase tracking-wider whitespace-nowrap">
+      <span className="text-xs text-amber-400/80 font-mono uppercase tracking-wider whitespace-nowrap">
         {label ?? "Estimated energy (kWh)"}
       </span>
       <svg width={200} height={28} aria-label="Color scale legend">
@@ -37,13 +37,13 @@ export default function ColorLegend({ maxValue, label }: Props) {
           const x = (i / (ticks.length - 1)) * 200;
           return (
             <g key={tick}>
-              <line x1={x} y1={12} x2={x} y2={16} stroke="#5c3d0a" strokeWidth={0.8} />
+              <line x1={x} y1={12} x2={x} y2={16} stroke="#7a5a2a" strokeWidth={0.8} />
               <text
                 x={x}
                 y={26}
                 textAnchor={i === 0 ? "start" : i === ticks.length - 1 ? "end" : "middle"}
-                fontSize={8}
-                fill="#7a5020"
+                fontSize={9}
+                fill="#b08040"
                 fontFamily="monospace"
               >
                 {tick === 0 ? "none" : formatKwh(tick)}
@@ -53,8 +53,8 @@ export default function ColorLegend({ maxValue, label }: Props) {
         })}
       </svg>
       <div className="flex items-center gap-1">
-        <div className="w-3 h-3 rounded-sm border border-amber-900/30" style={{ background: "#f5f0e8" }} />
-        <span className="text-[9px] text-amber-800/50">no data</span>
+        <div className="w-3 h-3 rounded-sm border border-amber-700/40" style={{ background: "#f5f0e8" }} />
+        <span className="text-xs text-amber-400/70">no data</span>
       </div>
     </div>
   );

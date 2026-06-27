@@ -12,11 +12,11 @@ interface Props {
 
 export default function CategoryToggle({ value, onChange }: Props) {
   return (
-    <div className="flex flex-col gap-1.5">
-      <div className="text-[10px] text-amber-700/60 font-mono uppercase tracking-wider px-1">
+    <div className="flex flex-col gap-2">
+      <div className="text-xs text-amber-400/80 font-mono uppercase tracking-wider px-1">
         Energy category
       </div>
-      <div className="flex flex-wrap gap-1.5">
+      <div className="flex flex-wrap gap-2">
         {CATEGORIES.map((cat) => {
           const active = cat === value;
           return (
@@ -25,11 +25,11 @@ export default function CategoryToggle({ value, onChange }: Props) {
               onClick={() => onChange(cat)}
               title={CATEGORY_DESCRIPTIONS[cat]}
               className={[
-                "px-3 py-1.5 rounded text-xs font-medium transition-all",
+                "px-3 py-1.5 rounded text-sm font-medium transition-all",
                 "border focus:outline-none focus-visible:ring-1 focus-visible:ring-amber-400",
                 active
                   ? "bg-amber-800 border-amber-600 text-amber-100"
-                  : "bg-amber-950/30 border-amber-900/30 text-amber-600/70 hover:border-amber-700/60 hover:text-amber-500",
+                  : "bg-amber-950/30 border-amber-800/40 text-amber-400/80 hover:border-amber-600/60 hover:text-amber-300",
               ].join(" ")}
             >
               {CATEGORY_LABELS[cat]}
@@ -37,7 +37,7 @@ export default function CategoryToggle({ value, onChange }: Props) {
           );
         })}
       </div>
-      <p className="text-[10px] text-amber-800/50 italic px-1 max-w-xl">
+      <p className="text-sm text-amber-400/80 italic px-1 max-w-xl">
         {CATEGORY_DESCRIPTIONS[value]}
       </p>
     </div>

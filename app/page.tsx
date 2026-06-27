@@ -119,10 +119,10 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto flex items-start justify-between gap-4">
           <div>
             <h1 className="text-2xl font-bold tracking-tight text-amber-100">Unmetered</h1>
-            <p className="text-sm text-amber-700/70 mt-1 max-w-2xl">
+            <p className="text-sm text-amber-400/80 mt-1 max-w-2xl">
               Estimating the energy extracted from enslaved Africans in building the United States —
               by county, by year, across four dimensions.{" "}
-              <span className="text-amber-800/50">A project of the Young People&apos;s Project.</span>
+              <span className="text-amber-500/70">A project of the Young People&apos;s Project.</span>
             </p>
           </div>
           <button
@@ -235,14 +235,14 @@ export default function HomePage() {
         </div>
 
         {/* Footnotes */}
-        <div className="text-[10px] text-amber-900/60 border-t border-amber-900/20 pt-3 space-y-1">
+        <div className="text-sm text-amber-400/70 border-t border-amber-900/20 pt-3 space-y-1.5">
           <p>
-            <strong className="text-amber-800/60">Historical boundaries:</strong> This map uses
-            modern boundaries. County/state lines changed significantly 1790–1865. Historical
+            <strong className="text-amber-400/90">Historical boundaries:</strong> This map uses
+            modern boundaries. County/state lines changed significantly 1615–1865. Historical
             boundary crosswalk is planned for a later phase.
           </p>
           <p>
-            <strong className="text-amber-800/60">Modeling rubric:</strong> Productive energy =
+            <strong className="text-amber-400/90">Modeling rubric:</strong> Productive energy =
             population × ~1,200 kWh/person/year (sustained manual labor metabolic rate). Foreclosed
             energy = mortality above baseline × years lost × average annual output. All rates are
             provisional — the rubric itself is part of the deliverable.
@@ -258,11 +258,11 @@ export default function HomePage() {
 function StatCard({ label, value, sub }: { label: string; value: string; sub: string }) {
   return (
     <div className="bg-amber-950/20 border border-amber-900/30 rounded-lg px-4 py-3 min-w-[200px]">
-      <div className="text-[10px] text-amber-700/60 font-mono uppercase tracking-wider mb-1">
+      <div className="text-xs text-amber-400/80 font-mono uppercase tracking-wider mb-1">
         {label}
       </div>
       <div className="text-xl font-bold font-mono text-amber-200 tabular-nums">{value}</div>
-      <div className="text-[10px] text-amber-800/50 mt-0.5">{sub}</div>
+      <div className="text-sm text-amber-400/70 mt-0.5">{sub}</div>
     </div>
   );
 }
