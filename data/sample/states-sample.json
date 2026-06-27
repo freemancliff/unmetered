@@ -1,0 +1,4524 @@
+[
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 0,
+      "resistance": 0,
+      "conflict": 0,
+      "foreclosed": 0
+    },
+    "population_enslaved": 0,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 1200000,
+      "resistance": 4000,
+      "conflict": 500,
+      "foreclosed": 28000
+    },
+    "population_enslaved": 1000,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 2400000,
+      "resistance": 8000,
+      "conflict": 1000,
+      "foreclosed": 56000
+    },
+    "population_enslaved": 2000,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 25800000,
+      "resistance": 86000,
+      "conflict": 10750,
+      "foreclosed": 602000
+    },
+    "population_enslaved": 21500,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 49200000,
+      "resistance": 164000,
+      "conflict": 20500,
+      "foreclosed": 1148000
+    },
+    "population_enslaved": 41000,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 95400000,
+      "resistance": 318000,
+      "conflict": 39750,
+      "foreclosed": 2226000
+    },
+    "population_enslaved": 79500,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 141600000,
+      "resistance": 472000,
+      "conflict": 59000,
+      "foreclosed": 3304000
+    },
+    "population_enslaved": 118000,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 222600000,
+      "resistance": 742000,
+      "conflict": 92750,
+      "foreclosed": 5194000
+    },
+    "population_enslaved": 185500,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 303600000,
+      "resistance": 1012000,
+      "conflict": 126500,
+      "foreclosed": 7084000
+    },
+    "population_enslaved": 253000,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 357506400,
+      "resistance": 1191688,
+      "conflict": 148961,
+      "foreclosed": 8341816
+    },
+    "population_enslaved": 297922,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 411412800,
+      "resistance": 1371376,
+      "conflict": 171422,
+      "foreclosed": 9599632
+    },
+    "population_enslaved": 342844,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 466754400,
+      "resistance": 1555848,
+      "conflict": 194481,
+      "foreclosed": 10890936
+    },
+    "population_enslaved": 388962,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "01",
+    "state": "AL",
+    "state_name": "Alabama",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 522096000,
+      "resistance": 1740320,
+      "conflict": 870160,
+      "foreclosed": 12182240
+    },
+    "population_enslaved": 435080,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 0,
+      "resistance": 0,
+      "conflict": 0,
+      "foreclosed": 0
+    },
+    "population_enslaved": 0,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 970800,
+      "resistance": 3236,
+      "conflict": 405,
+      "foreclosed": 22652
+    },
+    "population_enslaved": 809,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 1940400,
+      "resistance": 6468,
+      "conflict": 809,
+      "foreclosed": 45276
+    },
+    "population_enslaved": 1617,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 3716400,
+      "resistance": 12388,
+      "conflict": 1549,
+      "foreclosed": 86716
+    },
+    "population_enslaved": 3097,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 5491200,
+      "resistance": 18304,
+      "conflict": 2288,
+      "foreclosed": 128128
+    },
+    "population_enslaved": 4576,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 14707200,
+      "resistance": 49024,
+      "conflict": 6128,
+      "foreclosed": 343168
+    },
+    "population_enslaved": 12256,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 23922000,
+      "resistance": 79740,
+      "conflict": 9968,
+      "foreclosed": 558180
+    },
+    "population_enslaved": 19935,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 40221600,
+      "resistance": 134072,
+      "conflict": 16759,
+      "foreclosed": 938504
+    },
+    "population_enslaved": 33518,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 56520000,
+      "resistance": 188400,
+      "conflict": 23550,
+      "foreclosed": 1318800
+    },
+    "population_enslaved": 47100,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 94929600,
+      "resistance": 316432,
+      "conflict": 39554,
+      "foreclosed": 2215024
+    },
+    "population_enslaved": 79108,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "05",
+    "state": "AR",
+    "state_name": "Arkansas",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 133338000,
+      "resistance": 444460,
+      "conflict": 222230,
+      "foreclosed": 3111220
+    },
+    "population_enslaved": 111115,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 3310800,
+      "resistance": 11036,
+      "conflict": 1380,
+      "foreclosed": 77252
+    },
+    "population_enslaved": 2759,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 2226000,
+      "resistance": 7420,
+      "conflict": 928,
+      "foreclosed": 51940
+    },
+    "population_enslaved": 1855,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 1141200,
+      "resistance": 3804,
+      "conflict": 476,
+      "foreclosed": 26628
+    },
+    "population_enslaved": 951,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 757200,
+      "resistance": 2524,
+      "conflict": 316,
+      "foreclosed": 17668
+    },
+    "population_enslaved": 631,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 372000,
+      "resistance": 1240,
+      "conflict": 155,
+      "foreclosed": 8680
+    },
+    "population_enslaved": 310,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 244800,
+      "resistance": 816,
+      "conflict": 102,
+      "foreclosed": 5712
+    },
+    "population_enslaved": 204,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 116400,
+      "resistance": 388,
+      "conflict": 49,
+      "foreclosed": 2716
+    },
+    "population_enslaved": 97,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 73200,
+      "resistance": 244,
+      "conflict": 31,
+      "foreclosed": 1708
+    },
+    "population_enslaved": 61,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 30000,
+      "resistance": 100,
+      "conflict": 13,
+      "foreclosed": 700
+    },
+    "population_enslaved": 25,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 25200,
+      "resistance": 84,
+      "conflict": 11,
+      "foreclosed": 588
+    },
+    "population_enslaved": 21,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 20400,
+      "resistance": 68,
+      "conflict": 9,
+      "foreclosed": 476
+    },
+    "population_enslaved": 17,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "09",
+    "state": "CT",
+    "state_name": "Connecticut",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 10800,
+      "resistance": 36,
+      "conflict": 5,
+      "foreclosed": 252
+    },
+    "population_enslaved": 9,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 10664400,
+      "resistance": 35548,
+      "conflict": 4444,
+      "foreclosed": 248836
+    },
+    "population_enslaved": 8887,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 9024000,
+      "resistance": 30080,
+      "conflict": 3760,
+      "foreclosed": 210560
+    },
+    "population_enslaved": 7520,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 7383600,
+      "resistance": 24612,
+      "conflict": 3077,
+      "foreclosed": 172284
+    },
+    "population_enslaved": 6153,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 6198000,
+      "resistance": 20660,
+      "conflict": 2583,
+      "foreclosed": 144620
+    },
+    "population_enslaved": 5165,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 5012400,
+      "resistance": 16708,
+      "conflict": 2089,
+      "foreclosed": 116956
+    },
+    "population_enslaved": 4177,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 5211600,
+      "resistance": 17372,
+      "conflict": 2172,
+      "foreclosed": 121604
+    },
+    "population_enslaved": 4343,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 5410800,
+      "resistance": 18036,
+      "conflict": 2255,
+      "foreclosed": 126252
+    },
+    "population_enslaved": 4509,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 4681200,
+      "resistance": 15604,
+      "conflict": 1951,
+      "foreclosed": 109228
+    },
+    "population_enslaved": 3901,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 3950400,
+      "resistance": 13168,
+      "conflict": 1646,
+      "foreclosed": 92176
+    },
+    "population_enslaved": 3292,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 3538800,
+      "resistance": 11796,
+      "conflict": 1475,
+      "foreclosed": 82572
+    },
+    "population_enslaved": 2949,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 3126000,
+      "resistance": 10420,
+      "conflict": 1303,
+      "foreclosed": 72940
+    },
+    "population_enslaved": 2605,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 2937600,
+      "resistance": 9792,
+      "conflict": 1224,
+      "foreclosed": 68544
+    },
+    "population_enslaved": 2448,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 2748000,
+      "resistance": 9160,
+      "conflict": 1145,
+      "foreclosed": 64120
+    },
+    "population_enslaved": 2290,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 2452800,
+      "resistance": 8176,
+      "conflict": 1022,
+      "foreclosed": 57232
+    },
+    "population_enslaved": 2044,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "10",
+    "state": "DE",
+    "state_name": "Delaware",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 2157600,
+      "resistance": 7192,
+      "conflict": 3596,
+      "foreclosed": 50344
+    },
+    "population_enslaved": 1798,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "12",
+    "state": "FL",
+    "state_name": "Florida",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 18601200,
+      "resistance": 62004,
+      "conflict": 7751,
+      "foreclosed": 434028
+    },
+    "population_enslaved": 15501,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "12",
+    "state": "FL",
+    "state_name": "Florida",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 24730800,
+      "resistance": 82436,
+      "conflict": 10305,
+      "foreclosed": 577052
+    },
+    "population_enslaved": 20609,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "12",
+    "state": "FL",
+    "state_name": "Florida",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 30860400,
+      "resistance": 102868,
+      "conflict": 12859,
+      "foreclosed": 720076
+    },
+    "population_enslaved": 25717,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "12",
+    "state": "FL",
+    "state_name": "Florida",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 39016800,
+      "resistance": 130056,
+      "conflict": 16257,
+      "foreclosed": 910392
+    },
+    "population_enslaved": 32514,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "12",
+    "state": "FL",
+    "state_name": "Florida",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 47172000,
+      "resistance": 157240,
+      "conflict": 19655,
+      "foreclosed": 1100680
+    },
+    "population_enslaved": 39310,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "12",
+    "state": "FL",
+    "state_name": "Florida",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 60633600,
+      "resistance": 202112,
+      "conflict": 25264,
+      "foreclosed": 1414784
+    },
+    "population_enslaved": 50528,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "12",
+    "state": "FL",
+    "state_name": "Florida",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 74094000,
+      "resistance": 246980,
+      "conflict": 123490,
+      "foreclosed": 1728860
+    },
+    "population_enslaved": 61745,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 35116800,
+      "resistance": 117056,
+      "conflict": 14632,
+      "foreclosed": 819392
+    },
+    "population_enslaved": 29264,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 53202000,
+      "resistance": 177340,
+      "conflict": 22168,
+      "foreclosed": 1241380
+    },
+    "population_enslaved": 44335,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 71287200,
+      "resistance": 237624,
+      "conflict": 29703,
+      "foreclosed": 1663368
+    },
+    "population_enslaved": 59406,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 98774400,
+      "resistance": 329248,
+      "conflict": 41156,
+      "foreclosed": 2304736
+    },
+    "population_enslaved": 82312,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 126261600,
+      "resistance": 420872,
+      "conflict": 52609,
+      "foreclosed": 2946104
+    },
+    "population_enslaved": 105218,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 152923200,
+      "resistance": 509744,
+      "conflict": 63718,
+      "foreclosed": 3568208
+    },
+    "population_enslaved": 127436,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 179584800,
+      "resistance": 598616,
+      "conflict": 74827,
+      "foreclosed": 4190312
+    },
+    "population_enslaved": 149654,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 220311600,
+      "resistance": 734372,
+      "conflict": 91797,
+      "foreclosed": 5140604
+    },
+    "population_enslaved": 183593,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 261037200,
+      "resistance": 870124,
+      "conflict": 108766,
+      "foreclosed": 6090868
+    },
+    "population_enslaved": 217531,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 299085600,
+      "resistance": 996952,
+      "conflict": 124619,
+      "foreclosed": 6978664
+    },
+    "population_enslaved": 249238,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 337132800,
+      "resistance": 1123776,
+      "conflict": 140472,
+      "foreclosed": 7866432
+    },
+    "population_enslaved": 280944,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 397575600,
+      "resistance": 1325252,
+      "conflict": 165657,
+      "foreclosed": 9276764
+    },
+    "population_enslaved": 331313,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 458018400,
+      "resistance": 1526728,
+      "conflict": 190841,
+      "foreclosed": 10687096
+    },
+    "population_enslaved": 381682,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 506328000,
+      "resistance": 1687760,
+      "conflict": 210970,
+      "foreclosed": 11814320
+    },
+    "population_enslaved": 421940,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "13",
+    "state": "GA",
+    "state_name": "Georgia",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 554637600,
+      "resistance": 1848792,
+      "conflict": 924396,
+      "foreclosed": 12941544
+    },
+    "population_enslaved": 462198,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 14916000,
+      "resistance": 49720,
+      "conflict": 6215,
+      "foreclosed": 348040
+    },
+    "population_enslaved": 12430,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 31664400,
+      "resistance": 105548,
+      "conflict": 13194,
+      "foreclosed": 738836
+    },
+    "population_enslaved": 26387,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 48411600,
+      "resistance": 161372,
+      "conflict": 20172,
+      "foreclosed": 1129604
+    },
+    "population_enslaved": 40343,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 72542400,
+      "resistance": 241808,
+      "conflict": 30226,
+      "foreclosed": 1692656
+    },
+    "population_enslaved": 60452,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 96673200,
+      "resistance": 322244,
+      "conflict": 40281,
+      "foreclosed": 2255708
+    },
+    "population_enslaved": 80561,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 124376400,
+      "resistance": 414588,
+      "conflict": 51824,
+      "foreclosed": 2902116
+    },
+    "population_enslaved": 103647,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 152078400,
+      "resistance": 506928,
+      "conflict": 63366,
+      "foreclosed": 3548496
+    },
+    "population_enslaved": 126732,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 175167600,
+      "resistance": 583892,
+      "conflict": 72987,
+      "foreclosed": 4087244
+    },
+    "population_enslaved": 145973,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 198255600,
+      "resistance": 660852,
+      "conflict": 82607,
+      "foreclosed": 4625964
+    },
+    "population_enslaved": 165213,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 208483200,
+      "resistance": 694944,
+      "conflict": 86868,
+      "foreclosed": 4864608
+    },
+    "population_enslaved": 173736,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 218709600,
+      "resistance": 729032,
+      "conflict": 91129,
+      "foreclosed": 5103224
+    },
+    "population_enslaved": 182258,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 235944000,
+      "resistance": 786480,
+      "conflict": 98310,
+      "foreclosed": 5505360
+    },
+    "population_enslaved": 196620,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 253177200,
+      "resistance": 843924,
+      "conflict": 105491,
+      "foreclosed": 5907468
+    },
+    "population_enslaved": 210981,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 261878400,
+      "resistance": 872928,
+      "conflict": 109116,
+      "foreclosed": 6110496
+    },
+    "population_enslaved": 218232,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "21",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 270579600,
+      "resistance": 901932,
+      "conflict": 450966,
+      "foreclosed": 6313524
+    },
+    "population_enslaved": 225483,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 41592000,
+      "resistance": 138640,
+      "conflict": 17330,
+      "foreclosed": 970480
+    },
+    "population_enslaved": 34660,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 62234400,
+      "resistance": 207448,
+      "conflict": 25931,
+      "foreclosed": 1452136
+    },
+    "population_enslaved": 51862,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 82876800,
+      "resistance": 276256,
+      "conflict": 34532,
+      "foreclosed": 1933792
+    },
+    "population_enslaved": 69064,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 107191200,
+      "resistance": 357304,
+      "conflict": 44663,
+      "foreclosed": 2501128
+    },
+    "population_enslaved": 89326,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 131505600,
+      "resistance": 438352,
+      "conflict": 54794,
+      "foreclosed": 3068464
+    },
+    "population_enslaved": 109588,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 166824000,
+      "resistance": 556080,
+      "conflict": 69510,
+      "foreclosed": 3892560
+    },
+    "population_enslaved": 139020,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 202142400,
+      "resistance": 673808,
+      "conflict": 84226,
+      "foreclosed": 4716656
+    },
+    "population_enslaved": 168452,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 247957200,
+      "resistance": 826524,
+      "conflict": 103316,
+      "foreclosed": 5785668
+    },
+    "population_enslaved": 206631,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 293770800,
+      "resistance": 979236,
+      "conflict": 122405,
+      "foreclosed": 6854652
+    },
+    "population_enslaved": 244809,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 345921600,
+      "resistance": 1153072,
+      "conflict": 144134,
+      "foreclosed": 8071504
+    },
+    "population_enslaved": 288268,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "22",
+    "state": "LA",
+    "state_name": "Louisiana",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 398071200,
+      "resistance": 1326904,
+      "conflict": 663452,
+      "foreclosed": 9288328
+    },
+    "population_enslaved": 331726,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 123643200,
+      "resistance": 412144,
+      "conflict": 51518,
+      "foreclosed": 2885008
+    },
+    "population_enslaved": 103036,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 125203200,
+      "resistance": 417344,
+      "conflict": 52168,
+      "foreclosed": 2921408
+    },
+    "population_enslaved": 104336,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 126762000,
+      "resistance": 422540,
+      "conflict": 52818,
+      "foreclosed": 2957780
+    },
+    "population_enslaved": 105635,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 130282800,
+      "resistance": 434276,
+      "conflict": 54285,
+      "foreclosed": 3039932
+    },
+    "population_enslaved": 108569,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 133802400,
+      "resistance": 446008,
+      "conflict": 55751,
+      "foreclosed": 3122056
+    },
+    "population_enslaved": 111502,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 131340000,
+      "resistance": 437800,
+      "conflict": 54725,
+      "foreclosed": 3064600
+    },
+    "population_enslaved": 109450,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 128876400,
+      "resistance": 429588,
+      "conflict": 53699,
+      "foreclosed": 3007116
+    },
+    "population_enslaved": 107397,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 126235200,
+      "resistance": 420784,
+      "conflict": 52598,
+      "foreclosed": 2945488
+    },
+    "population_enslaved": 105196,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 123592800,
+      "resistance": 411976,
+      "conflict": 51497,
+      "foreclosed": 2883832
+    },
+    "population_enslaved": 102994,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 115639200,
+      "resistance": 385464,
+      "conflict": 48183,
+      "foreclosed": 2698248
+    },
+    "population_enslaved": 96366,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 107684400,
+      "resistance": 358948,
+      "conflict": 44869,
+      "foreclosed": 2512636
+    },
+    "population_enslaved": 89737,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 108063600,
+      "resistance": 360212,
+      "conflict": 45027,
+      "foreclosed": 2521484
+    },
+    "population_enslaved": 90053,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 108441600,
+      "resistance": 361472,
+      "conflict": 45184,
+      "foreclosed": 2530304
+    },
+    "population_enslaved": 90368,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 106534800,
+      "resistance": 355116,
+      "conflict": 44390,
+      "foreclosed": 2485812
+    },
+    "population_enslaved": 88779,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "24",
+    "state": "MD",
+    "state_name": "Maryland",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 104626800,
+      "resistance": 348756,
+      "conflict": 174378,
+      "foreclosed": 2441292
+    },
+    "population_enslaved": 87189,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 4186800,
+      "resistance": 13956,
+      "conflict": 1745,
+      "foreclosed": 97692
+    },
+    "population_enslaved": 3489,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 12346800,
+      "resistance": 41156,
+      "conflict": 5145,
+      "foreclosed": 288092
+    },
+    "population_enslaved": 10289,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 20505600,
+      "resistance": 68352,
+      "conflict": 8544,
+      "foreclosed": 478464
+    },
+    "population_enslaved": 17088,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 29941200,
+      "resistance": 99804,
+      "conflict": 12476,
+      "foreclosed": 698628
+    },
+    "population_enslaved": 24951,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 39376800,
+      "resistance": 131256,
+      "conflict": 16407,
+      "foreclosed": 918792
+    },
+    "population_enslaved": 32814,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 59084400,
+      "resistance": 196948,
+      "conflict": 24619,
+      "foreclosed": 1378636
+    },
+    "population_enslaved": 49237,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 78790800,
+      "resistance": 262636,
+      "conflict": 32830,
+      "foreclosed": 1838452
+    },
+    "population_enslaved": 65659,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 156522000,
+      "resistance": 521740,
+      "conflict": 65218,
+      "foreclosed": 3652180
+    },
+    "population_enslaved": 130435,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 234253200,
+      "resistance": 780844,
+      "conflict": 97606,
+      "foreclosed": 5465908
+    },
+    "population_enslaved": 195211,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 303054000,
+      "resistance": 1010180,
+      "conflict": 126273,
+      "foreclosed": 7071260
+    },
+    "population_enslaved": 252545,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 371853600,
+      "resistance": 1239512,
+      "conflict": 154939,
+      "foreclosed": 8676584
+    },
+    "population_enslaved": 309878,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 447906000,
+      "resistance": 1493020,
+      "conflict": 186628,
+      "foreclosed": 10451140
+    },
+    "population_enslaved": 373255,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "28",
+    "state": "MS",
+    "state_name": "Mississippi",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 523957200,
+      "resistance": 1746524,
+      "conflict": 873262,
+      "foreclosed": 12225668
+    },
+    "population_enslaved": 436631,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 12266400,
+      "resistance": 40888,
+      "conflict": 5111,
+      "foreclosed": 286216
+    },
+    "population_enslaved": 10222,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 21188400,
+      "resistance": 70628,
+      "conflict": 8829,
+      "foreclosed": 494396
+    },
+    "population_enslaved": 17657,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 30109200,
+      "resistance": 100364,
+      "conflict": 12546,
+      "foreclosed": 702548
+    },
+    "population_enslaved": 25091,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 49999200,
+      "resistance": 166664,
+      "conflict": 20833,
+      "foreclosed": 1166648
+    },
+    "population_enslaved": 41666,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 69888000,
+      "resistance": 232960,
+      "conflict": 29120,
+      "foreclosed": 1630720
+    },
+    "population_enslaved": 58240,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 87397200,
+      "resistance": 291324,
+      "conflict": 36416,
+      "foreclosed": 2039268
+    },
+    "population_enslaved": 72831,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 104906400,
+      "resistance": 349688,
+      "conflict": 43711,
+      "foreclosed": 2447816
+    },
+    "population_enslaved": 87422,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 121412400,
+      "resistance": 404708,
+      "conflict": 50589,
+      "foreclosed": 2832956
+    },
+    "population_enslaved": 101177,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "29",
+    "state": "MO",
+    "state_name": "Missouri",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 137917200,
+      "resistance": 459724,
+      "conflict": 229862,
+      "foreclosed": 3218068
+    },
+    "population_enslaved": 114931,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 120686400,
+      "resistance": 402288,
+      "conflict": 50286,
+      "foreclosed": 2816016
+    },
+    "population_enslaved": 100572,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 140320800,
+      "resistance": 467736,
+      "conflict": 58467,
+      "foreclosed": 3274152
+    },
+    "population_enslaved": 116934,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 159955200,
+      "resistance": 533184,
+      "conflict": 66648,
+      "foreclosed": 3732288
+    },
+    "population_enslaved": 133296,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 181272000,
+      "resistance": 604240,
+      "conflict": 75530,
+      "foreclosed": 4229680
+    },
+    "population_enslaved": 151060,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 202588800,
+      "resistance": 675296,
+      "conflict": 84412,
+      "foreclosed": 4727072
+    },
+    "population_enslaved": 168824,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 224305200,
+      "resistance": 747684,
+      "conflict": 93461,
+      "foreclosed": 5233788
+    },
+    "population_enslaved": 186921,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 246020400,
+      "resistance": 820068,
+      "conflict": 102509,
+      "foreclosed": 5740476
+    },
+    "population_enslaved": 205017,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 270370800,
+      "resistance": 901236,
+      "conflict": 112655,
+      "foreclosed": 6308652
+    },
+    "population_enslaved": 225309,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 294721200,
+      "resistance": 982404,
+      "conflict": 122801,
+      "foreclosed": 6876828
+    },
+    "population_enslaved": 245601,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 294850800,
+      "resistance": 982836,
+      "conflict": 122855,
+      "foreclosed": 6879852
+    },
+    "population_enslaved": 245709,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 294980400,
+      "resistance": 983268,
+      "conflict": 122909,
+      "foreclosed": 6882876
+    },
+    "population_enslaved": 245817,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 320619600,
+      "resistance": 1068732,
+      "conflict": 133592,
+      "foreclosed": 7481124
+    },
+    "population_enslaved": 267183,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 346257600,
+      "resistance": 1154192,
+      "conflict": 144274,
+      "foreclosed": 8079344
+    },
+    "population_enslaved": 288548,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 371764800,
+      "resistance": 1239216,
+      "conflict": 154902,
+      "foreclosed": 8674512
+    },
+    "population_enslaved": 309804,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "37",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 397270800,
+      "resistance": 1324236,
+      "conflict": 662118,
+      "foreclosed": 9269652
+    },
+    "population_enslaved": 331059,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 13707600,
+      "resistance": 45692,
+      "conflict": 5712,
+      "foreclosed": 319844
+    },
+    "population_enslaved": 11423,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 14307600,
+      "resistance": 47692,
+      "conflict": 5962,
+      "foreclosed": 333844
+    },
+    "population_enslaved": 11923,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 14906400,
+      "resistance": 49688,
+      "conflict": 6211,
+      "foreclosed": 347816
+    },
+    "population_enslaved": 12422,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 13964400,
+      "resistance": 46548,
+      "conflict": 5819,
+      "foreclosed": 325836
+    },
+    "population_enslaved": 11637,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 13021200,
+      "resistance": 43404,
+      "conflict": 5426,
+      "foreclosed": 303828
+    },
+    "population_enslaved": 10851,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 11044800,
+      "resistance": 36816,
+      "conflict": 4602,
+      "foreclosed": 257712
+    },
+    "population_enslaved": 9204,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 9068400,
+      "resistance": 30228,
+      "conflict": 3779,
+      "foreclosed": 211596
+    },
+    "population_enslaved": 7557,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 5887200,
+      "resistance": 19624,
+      "conflict": 2453,
+      "foreclosed": 137368
+    },
+    "population_enslaved": 4906,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 2704800,
+      "resistance": 9016,
+      "conflict": 1127,
+      "foreclosed": 63112
+    },
+    "population_enslaved": 2254,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 1756800,
+      "resistance": 5856,
+      "conflict": 732,
+      "foreclosed": 40992
+    },
+    "population_enslaved": 1464,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 808800,
+      "resistance": 2696,
+      "conflict": 337,
+      "foreclosed": 18872
+    },
+    "population_enslaved": 674,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 546000,
+      "resistance": 1820,
+      "conflict": 228,
+      "foreclosed": 12740
+    },
+    "population_enslaved": 455,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 283200,
+      "resistance": 944,
+      "conflict": 118,
+      "foreclosed": 6608
+    },
+    "population_enslaved": 236,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 152400,
+      "resistance": 508,
+      "conflict": 64,
+      "foreclosed": 3556
+    },
+    "population_enslaved": 127,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "34",
+    "state": "NJ",
+    "state_name": "New Jersey",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 21600,
+      "resistance": 72,
+      "conflict": 36,
+      "foreclosed": 504
+    },
+    "population_enslaved": 18,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 25431600,
+      "resistance": 84772,
+      "conflict": 10597,
+      "foreclosed": 593404
+    },
+    "population_enslaved": 21193,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 25083600,
+      "resistance": 83612,
+      "conflict": 10452,
+      "foreclosed": 585284
+    },
+    "population_enslaved": 20903,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 24735600,
+      "resistance": 82452,
+      "conflict": 10307,
+      "foreclosed": 577164
+    },
+    "population_enslaved": 20613,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 21378000,
+      "resistance": 71260,
+      "conflict": 8908,
+      "foreclosed": 498820
+    },
+    "population_enslaved": 17815,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 18020400,
+      "resistance": 60068,
+      "conflict": 7509,
+      "foreclosed": 420476
+    },
+    "population_enslaved": 15017,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 15063600,
+      "resistance": 50212,
+      "conflict": 6277,
+      "foreclosed": 351484
+    },
+    "population_enslaved": 12553,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 12105600,
+      "resistance": 40352,
+      "conflict": 5044,
+      "foreclosed": 282464
+    },
+    "population_enslaved": 10088,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 6098400,
+      "resistance": 20328,
+      "conflict": 2541,
+      "foreclosed": 142296
+    },
+    "population_enslaved": 5082,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 90000,
+      "resistance": 300,
+      "conflict": 38,
+      "foreclosed": 2100
+    },
+    "population_enslaved": 75,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 48000,
+      "resistance": 160,
+      "conflict": 20,
+      "foreclosed": 1120
+    },
+    "population_enslaved": 40,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 4800,
+      "resistance": 16,
+      "conflict": 2,
+      "foreclosed": 112
+    },
+    "population_enslaved": 4,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "36",
+    "state": "NY",
+    "state_name": "New York",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 2400,
+      "resistance": 8,
+      "conflict": 1,
+      "foreclosed": 56
+    },
+    "population_enslaved": 2,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 4484400,
+      "resistance": 14948,
+      "conflict": 1869,
+      "foreclosed": 104636
+    },
+    "population_enslaved": 3737,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 3266400,
+      "resistance": 10888,
+      "conflict": 1361,
+      "foreclosed": 76216
+    },
+    "population_enslaved": 2722,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 2047200,
+      "resistance": 6824,
+      "conflict": 853,
+      "foreclosed": 47768
+    },
+    "population_enslaved": 1706,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 1501200,
+      "resistance": 5004,
+      "conflict": 626,
+      "foreclosed": 35028
+    },
+    "population_enslaved": 1251,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 954000,
+      "resistance": 3180,
+      "conflict": 398,
+      "foreclosed": 22260
+    },
+    "population_enslaved": 795,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 603600,
+      "resistance": 2012,
+      "conflict": 252,
+      "foreclosed": 14084
+    },
+    "population_enslaved": 503,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 253200,
+      "resistance": 844,
+      "conflict": 106,
+      "foreclosed": 5908
+    },
+    "population_enslaved": 211,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 358800,
+      "resistance": 1196,
+      "conflict": 150,
+      "foreclosed": 8372
+    },
+    "population_enslaved": 299,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 463200,
+      "resistance": 1544,
+      "conflict": 193,
+      "foreclosed": 10808
+    },
+    "population_enslaved": 386,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 270000,
+      "resistance": 900,
+      "conflict": 113,
+      "foreclosed": 6300
+    },
+    "population_enslaved": 225,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 76800,
+      "resistance": 256,
+      "conflict": 32,
+      "foreclosed": 1792
+    },
+    "population_enslaved": 64,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "42",
+    "state": "PA",
+    "state_name": "Pennsylvania",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 38400,
+      "resistance": 128,
+      "conflict": 16,
+      "foreclosed": 896
+    },
+    "population_enslaved": 32,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 128512800,
+      "resistance": 428376,
+      "conflict": 53547,
+      "foreclosed": 2998632
+    },
+    "population_enslaved": 107094,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 151947600,
+      "resistance": 506492,
+      "conflict": 63312,
+      "foreclosed": 3545444
+    },
+    "population_enslaved": 126623,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 175381200,
+      "resistance": 584604,
+      "conflict": 73076,
+      "foreclosed": 4092228
+    },
+    "population_enslaved": 146151,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 205509600,
+      "resistance": 685032,
+      "conflict": 85629,
+      "foreclosed": 4795224
+    },
+    "population_enslaved": 171258,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 235638000,
+      "resistance": 785460,
+      "conflict": 98183,
+      "foreclosed": 5498220
+    },
+    "population_enslaved": 196365,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 272904000,
+      "resistance": 909680,
+      "conflict": 113710,
+      "foreclosed": 6367760
+    },
+    "population_enslaved": 227420,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 310170000,
+      "resistance": 1033900,
+      "conflict": 129238,
+      "foreclosed": 7237300
+    },
+    "population_enslaved": 258475,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 344325600,
+      "resistance": 1147752,
+      "conflict": 143469,
+      "foreclosed": 8034264
+    },
+    "population_enslaved": 286938,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 378481200,
+      "resistance": 1261604,
+      "conflict": 157701,
+      "foreclosed": 8831228
+    },
+    "population_enslaved": 315401,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 385464000,
+      "resistance": 1284880,
+      "conflict": 160610,
+      "foreclosed": 8994160
+    },
+    "population_enslaved": 321220,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 392445600,
+      "resistance": 1308152,
+      "conflict": 163519,
+      "foreclosed": 9157064
+    },
+    "population_enslaved": 327038,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 427213200,
+      "resistance": 1424044,
+      "conflict": 178006,
+      "foreclosed": 9968308
+    },
+    "population_enslaved": 356011,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 461980800,
+      "resistance": 1539936,
+      "conflict": 192492,
+      "foreclosed": 10779552
+    },
+    "population_enslaved": 384984,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 472434000,
+      "resistance": 1574780,
+      "conflict": 196848,
+      "foreclosed": 11023460
+    },
+    "population_enslaved": 393695,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "45",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 482887200,
+      "resistance": 1609624,
+      "conflict": 804812,
+      "foreclosed": 11267368
+    },
+    "population_enslaved": 402406,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 4100400,
+      "resistance": 13668,
+      "conflict": 1709,
+      "foreclosed": 95676
+    },
+    "population_enslaved": 3417,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 10201200,
+      "resistance": 34004,
+      "conflict": 4251,
+      "foreclosed": 238028
+    },
+    "population_enslaved": 8501,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 16300800,
+      "resistance": 54336,
+      "conflict": 6792,
+      "foreclosed": 380352
+    },
+    "population_enslaved": 13584,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 34872000,
+      "resistance": 116240,
+      "conflict": 14530,
+      "foreclosed": 813680
+    },
+    "population_enslaved": 29060,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 53442000,
+      "resistance": 178140,
+      "conflict": 22268,
+      "foreclosed": 1246980
+    },
+    "population_enslaved": 44535,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 74785200,
+      "resistance": 249284,
+      "conflict": 31161,
+      "foreclosed": 1744988
+    },
+    "population_enslaved": 62321,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 96128400,
+      "resistance": 320428,
+      "conflict": 40054,
+      "foreclosed": 2242996
+    },
+    "population_enslaved": 80107,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 133026000,
+      "resistance": 443420,
+      "conflict": 55428,
+      "foreclosed": 3103940
+    },
+    "population_enslaved": 110855,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 169923600,
+      "resistance": 566412,
+      "conflict": 70802,
+      "foreclosed": 3964884
+    },
+    "population_enslaved": 141603,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 194797200,
+      "resistance": 649324,
+      "conflict": 81166,
+      "foreclosed": 4545268
+    },
+    "population_enslaved": 162331,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 219670800,
+      "resistance": 732236,
+      "conflict": 91530,
+      "foreclosed": 5125652
+    },
+    "population_enslaved": 183059,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 253510800,
+      "resistance": 845036,
+      "conflict": 105630,
+      "foreclosed": 5915252
+    },
+    "population_enslaved": 211259,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 287350800,
+      "resistance": 957836,
+      "conflict": 119730,
+      "foreclosed": 6704852
+    },
+    "population_enslaved": 239459,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 309106800,
+      "resistance": 1030356,
+      "conflict": 128795,
+      "foreclosed": 7212492
+    },
+    "population_enslaved": 257589,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "47",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 330862800,
+      "resistance": 1102876,
+      "conflict": 551438,
+      "foreclosed": 7720132
+    },
+    "population_enslaved": 275719,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "48",
+    "state": "TX",
+    "state_name": "Texas",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 69793200,
+      "resistance": 232644,
+      "conflict": 29081,
+      "foreclosed": 1628508
+    },
+    "population_enslaved": 58161,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "48",
+    "state": "TX",
+    "state_name": "Texas",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 144436800,
+      "resistance": 481456,
+      "conflict": 60182,
+      "foreclosed": 3370192
+    },
+    "population_enslaved": 120364,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "48",
+    "state": "TX",
+    "state_name": "Texas",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 219079200,
+      "resistance": 730264,
+      "conflict": 365132,
+      "foreclosed": 5111848
+    },
+    "population_enslaved": 182566,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1790,
+    "energy_kwh": {
+      "productive": 351152400,
+      "resistance": 1170508,
+      "conflict": 146314,
+      "foreclosed": 8193556
+    },
+    "population_enslaved": 292627,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1795,
+    "energy_kwh": {
+      "productive": 383054400,
+      "resistance": 1276848,
+      "conflict": 159606,
+      "foreclosed": 8937936
+    },
+    "population_enslaved": 319212,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1800,
+    "energy_kwh": {
+      "productive": 414955200,
+      "resistance": 1383184,
+      "conflict": 172898,
+      "foreclosed": 9682288
+    },
+    "population_enslaved": 345796,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1805,
+    "energy_kwh": {
+      "productive": 442988400,
+      "resistance": 1476628,
+      "conflict": 184579,
+      "foreclosed": 10336396
+    },
+    "population_enslaved": 369157,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1810,
+    "energy_kwh": {
+      "productive": 471021600,
+      "resistance": 1570072,
+      "conflict": 196259,
+      "foreclosed": 10990504
+    },
+    "population_enslaved": 392518,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1815,
+    "energy_kwh": {
+      "productive": 490603200,
+      "resistance": 1635344,
+      "conflict": 204418,
+      "foreclosed": 11447408
+    },
+    "population_enslaved": 408836,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1820,
+    "energy_kwh": {
+      "productive": 510183600,
+      "resistance": 1700612,
+      "conflict": 212577,
+      "foreclosed": 11904284
+    },
+    "population_enslaved": 425153,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1825,
+    "energy_kwh": {
+      "productive": 536946000,
+      "resistance": 1789820,
+      "conflict": 223728,
+      "foreclosed": 12528740
+    },
+    "population_enslaved": 447455,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1830,
+    "energy_kwh": {
+      "productive": 563708400,
+      "resistance": 1879028,
+      "conflict": 234879,
+      "foreclosed": 13153196
+    },
+    "population_enslaved": 469757,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1835,
+    "energy_kwh": {
+      "productive": 551246400,
+      "resistance": 1837488,
+      "conflict": 229686,
+      "foreclosed": 12862416
+    },
+    "population_enslaved": 459372,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1840,
+    "energy_kwh": {
+      "productive": 538784400,
+      "resistance": 1795948,
+      "conflict": 224494,
+      "foreclosed": 12571636
+    },
+    "population_enslaved": 448987,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1845,
+    "energy_kwh": {
+      "productive": 552909600,
+      "resistance": 1843032,
+      "conflict": 230379,
+      "foreclosed": 12901224
+    },
+    "population_enslaved": 460758,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1850,
+    "energy_kwh": {
+      "productive": 567033600,
+      "resistance": 1890112,
+      "conflict": 236264,
+      "foreclosed": 13230784
+    },
+    "population_enslaved": 472528,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1855,
+    "energy_kwh": {
+      "productive": 578036400,
+      "resistance": 1926788,
+      "conflict": 240849,
+      "foreclosed": 13487516
+    },
+    "population_enslaved": 481697,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  },
+  {
+    "state_fips": "51",
+    "state": "VA",
+    "state_name": "Virginia",
+    "year": 1860,
+    "energy_kwh": {
+      "productive": 589038000,
+      "resistance": 1963460,
+      "conflict": 981730,
+      "foreclosed": 13744220
+    },
+    "population_enslaved": 490865,
+    "confidence": "estimated",
+    "sources": [
+      "SAMPLE DATA — NOT HISTORICALLY VALIDATED",
+      "Population anchors: US Census Slave Schedules (1790–1860)"
+    ],
+    "methodology_note": "SAMPLE DATA. Productive energy: population × ~1,200 kWh/person/year (metabolic labor estimate). Resistance, Conflict, Foreclosed: rough per-capita rates for placeholder visualization. These numbers are for development purposes only. Real data integration is Phase 5."
+  }
+]
