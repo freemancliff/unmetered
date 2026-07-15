@@ -1,8 +1,12 @@
 "use client";
 
 import { useState, useMemo, useEffect } from "react";
+import Link from "next/link";
 import type { DisplayCategory, StateDataPoint, CountyDataPoint, EnergyBreakdown } from "@/data/types";
 import { getCategoryValue, CATEGORY_LABELS } from "@/data/types";
+import { YEARS, STATE_META } from "@/data/assumptions";
+import { computeStateData } from "@/lib/computeData";
+import { useAssumptions } from "@/contexts/AssumptionsContext";
 import NationalMap from "@/components/map/NationalMap";
 import CountyMap from "@/components/map/CountyMap";
 import CountyPanel from "@/components/map/CountyPanel";
@@ -11,13 +15,12 @@ import MethodologyDrawer from "@/components/map/MethodologyDrawer";
 import YearSlider from "@/components/controls/YearSlider";
 import CategoryToggle from "@/components/controls/CategoryToggle";
 import SampleDataBanner from "@/components/SampleDataBanner";
+import TuningPanel from "@/components/tuning/TuningPanel";
 import { formatKwh } from "@/lib/colorScale";
-import sampleData from "@/data/sample/states-sample.json";
 
-const ALL_DATA = sampleData as StateDataPoint[];
-const AVAILABLE_YEARS = [...new Set(ALL_DATA.map((d) => d.year))].sort((a, b) => a - b);
-const MIN_YEAR = AVAILABLE_YEARS[0];
-const MAX_YEAR = AVAILABLE_YEARS[AVAILABLE_YEARS.length - 1];
+const AVAILABLE_YEARS = YEARS;
+const MIN_YEAR = YEARS[0];
+const MAX_YEAR = YEARS[YEARS.length - 1];
 
 function snapYear(year: number) {
   return AVAILABLE_YEARS.reduce((prev, y) =>
@@ -25,7 +28,6 @@ function snapYear(year: number) {
   );
 }
 
-// Aggregate all years for a state into a single synthetic StateDataPoint
 function aggregateState(rows: StateDataPoint[]): StateDataPoint {
   const energy: EnergyBreakdown = { productive: 0, resistance: 0, conflict: 0, foreclosed: 0 };
   let population = 0;
@@ -45,7 +47,12 @@ function aggregateState(rows: StateDataPoint[]): StateDataPoint {
   };
 }
 
+// State names from static meta — not affected by assumption changes
+const STATE_NAMES = new Map(Object.entries(STATE_META).map(([abbr, m]) => [abbr, m.name]));
+
 export default function HomePage() {
+  const { assumptions, modified, resetAssumptions } = useAssumptions();
+
   const [year, setYear] = useState(1850);
   const [allYearsMode, setAllYearsMode] = useState(false);
   const [category, setCategory] = useState<DisplayCategory>("total");
@@ -57,6 +64,7 @@ export default function HomePage() {
   const [selectedCounty, setSelectedCounty] = useState<CountyDataPoint | null>(null);
   const [selectedCountyFips, setSelectedCountyFips] = useState<string | null>(null);
   const [methodologyOpen, setMethodologyOpen] = useState(false);
+  const [tuningOpen, setTuningOpen] = useState(false);
 
   useEffect(() => {
     fetch("/topojson/counties-10m.json")
@@ -64,9 +72,11 @@ export default function HomePage() {
       .then(setTopoData);
   }, []);
 
+  // All state data recomputed whenever assumptions change
+  const ALL_DATA = useMemo(() => computeStateData(assumptions), [assumptions]);
+
   const snappedYear = snapYear(year);
 
-  // All-years aggregated state data (keyed by abbr)
   const allYearsDataByState = useMemo<Map<string, StateDataPoint>>(() => {
     const byAbbr = new Map<string, StateDataPoint[]>();
     for (const d of ALL_DATA) {
@@ -77,14 +87,14 @@ export default function HomePage() {
     const result = new Map<string, StateDataPoint>();
     for (const [abbr, rows] of byAbbr) result.set(abbr, aggregateState(rows));
     return result;
-  }, []);
+  }, [ALL_DATA]);
 
   const dataByState = useMemo<Map<string, StateDataPoint>>(() => {
     if (allYearsMode) return allYearsDataByState;
     return new Map(
       ALL_DATA.filter((d) => d.year === snappedYear).map((d) => [d.state, d])
     );
-  }, [snappedYear, allYearsMode, allYearsDataByState]);
+  }, [snappedYear, allYearsMode, allYearsDataByState, ALL_DATA]);
 
   const nationalTotals = useMemo(() => {
     const entries = [...dataByState.values()];
@@ -95,14 +105,8 @@ export default function HomePage() {
     };
   }, [dataByState, category]);
 
-  const stateNames = useMemo(() => {
-    const m = new Map<string, string>();
-    for (const d of ALL_DATA) m.set(d.state, d.state_name);
-    return m;
-  }, []);
-
   function handleStateClick(abbr: string) {
-    const name = stateNames.get(abbr) ?? abbr;
+    const name = STATE_NAMES.get(abbr) ?? abbr;
     setSelectedStateForPanel({ abbr, name });
   }
 
@@ -156,13 +160,54 @@ export default function HomePage() {
               <span className="text-amber-500/70">A project of the Young People&apos;s Project.</span>
             </p>
           </div>
-          <button
-            onClick={() => setMethodologyOpen(true)}
-            className="flex-shrink-0 mt-1 px-3 py-1.5 rounded border border-amber-800/40 bg-amber-950/20 text-xs text-amber-400/80 hover:border-amber-600/60 hover:text-amber-300 transition-colors font-mono uppercase tracking-wider"
-          >
-            Methodology
-          </button>
+          <div className="flex items-center gap-2 flex-shrink-0 mt-1">
+            <Link
+              href="/simulations"
+              className="px-3 py-1.5 rounded border border-amber-700/60 bg-amber-900/30 text-xs text-amber-300/90 hover:border-amber-500/80 hover:text-amber-200 transition-colors font-mono uppercase tracking-wider"
+            >
+              Math Lab
+            </Link>
+            <Link
+              href="/calculator"
+              className="px-3 py-1.5 rounded border border-amber-800/40 bg-amber-950/20 text-xs text-amber-400/80 hover:border-amber-600/60 hover:text-amber-300 transition-colors font-mono uppercase tracking-wider"
+            >
+              kWh Calculator
+            </Link>
+            <button
+              onClick={() => setMethodologyOpen(true)}
+              className="px-3 py-1.5 rounded border border-amber-800/40 bg-amber-950/20 text-xs text-amber-400/80 hover:border-amber-600/60 hover:text-amber-300 transition-colors font-mono uppercase tracking-wider"
+            >
+              Methodology
+            </button>
+            <button
+              onClick={() => setTuningOpen((v) => !v)}
+              className={[
+                "px-3 py-1.5 rounded border text-xs transition-colors font-mono uppercase tracking-wider",
+                tuningOpen
+                  ? "border-amber-500/60 bg-amber-900/30 text-amber-300"
+                  : modified
+                    ? "border-amber-600/60 bg-amber-900/20 text-amber-400 ring-1 ring-amber-600/30"
+                    : "border-amber-800/40 bg-amber-950/20 text-amber-400/80 hover:border-amber-600/60 hover:text-amber-300",
+              ].join(" ")}
+            >
+              {modified ? "⚙ Tuning·" : "Tuning"}
+            </button>
+          </div>
         </div>
+
+        {/* Custom assumptions banner */}
+        {modified && (
+          <div className="max-w-7xl mx-auto mt-2 flex items-center gap-3 text-xs text-amber-400/80 font-mono">
+            <span className="text-amber-500/70">⚙</span>
+            <span>Custom assumptions active — map values differ from defaults.</span>
+            <button
+              onClick={resetAssumptions}
+              className="text-amber-600/70 hover:text-amber-400 underline underline-offset-2 transition-colors"
+            >
+              Reset
+            </button>
+          </div>
+        )}
       </header>
 
       <main className="flex-1 flex flex-col max-w-7xl mx-auto w-full px-4 py-4 gap-4">
@@ -287,6 +332,7 @@ export default function HomePage() {
       </main>
 
       <MethodologyDrawer open={methodologyOpen} onClose={() => setMethodologyOpen(false)} />
+      <TuningPanel open={tuningOpen} onClose={() => setTuningOpen(false)} />
     </div>
   );
 }

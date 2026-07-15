@@ -8,6 +8,8 @@ import type { FeatureCollection, Feature } from "geojson";
 import type { CountyDataPoint, DisplayCategory } from "@/data/types";
 import { getCategoryValue } from "@/data/types";
 import { getColor, formatKwh } from "@/lib/colorScale";
+import { scaleCountyData } from "@/lib/computeData";
+import { useAssumptions } from "@/contexts/AssumptionsContext";
 import ColorLegend from "./ColorLegend";
 import { FIPS_TO_ABBR } from "@/lib/geo";
 
@@ -40,6 +42,7 @@ export default function CountyMap({
   onCountyDataUpdate,
   onBack,
 }: Props) {
+  const { assumptions } = useAssumptions();
   const [countyData, setCountyData] = useState<CountyDataPoint[] | null>(null);
   const [loading, setLoading] = useState(true);
   const [hoveredFips, setHoveredFips] = useState<string | null>(null);
@@ -79,15 +82,21 @@ export default function CountyMap({
     return { projection: proj, pathGenerator: geoPath(proj) };
   }, [stateCounties]);
 
+  // Scale county data against active assumptions whenever they change
+  const scaledCountyData = useMemo<CountyDataPoint[] | null>(() => {
+    if (!countyData) return null;
+    return scaleCountyData(countyData, assumptions, stateAbbr);
+  }, [countyData, assumptions, stateAbbr]);
+
   // Index county data by fips — single year or all-years aggregate
   const dataByFips = useMemo<Map<string, CountyDataPoint>>(() => {
-    if (!countyData) return new Map();
+    if (!scaledCountyData) return new Map();
     if (!allYearsMode) {
-      return new Map(countyData.filter((d) => d.year === year).map((d) => [d.county_fips, d]));
+      return new Map(scaledCountyData.filter((d) => d.year === year).map((d) => [d.county_fips, d]));
     }
     // Aggregate all years per county
     const byFips = new Map<string, CountyDataPoint>();
-    for (const d of countyData) {
+    for (const d of scaledCountyData) {
       const existing = byFips.get(d.county_fips);
       if (!existing) {
         byFips.set(d.county_fips, { ...d, energy_kwh: { ...d.energy_kwh }, population_estimate: d.population_estimate });
@@ -100,7 +109,7 @@ export default function CountyMap({
       }
     }
     return byFips;
-  }, [countyData, year, allYearsMode]);
+  }, [scaledCountyData, year, allYearsMode]);
 
   // When the selected county's data changes (year change), notify parent so the panel updates
   const onCountyDataUpdateRef = useRef(onCountyDataUpdate);
