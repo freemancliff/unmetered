@@ -162,7 +162,7 @@ export default function HomePage() {
           </div>
           <div className="flex items-center gap-2 flex-shrink-0 mt-1">
             <Link
-              href="/simulations"
+              href="https://www.cliff.phd/energylab"
               className="px-3 py-1.5 rounded border border-amber-700/60 bg-amber-900/30 text-xs text-amber-300/90 hover:border-amber-500/80 hover:text-amber-200 transition-colors font-mono uppercase tracking-wider"
             >
               Math Lab
